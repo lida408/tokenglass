@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-labelledby="sp-title sp-desc">
+  <title id="sp-title">TokenGlass — See every AI token you burned this year</title>
+  <desc id="sp-desc">GitHub Social Preview banner for TokenGlass: 100% local, zero API keys, instant shareable receipts and Wrapped cards for Claude Code, Codex CLI, Cursor, Gemini CLI, OpenCode, and Cline.</desc>
+  <defs>
+    <linearGradient id="sp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="60%" stop-color="#0C0E12"/>
+      <stop offset="100%" stop-color="#090C0B"/>
+    </linearGradient>
+    <radialGradient id="sp-glow-em" cx="24%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#10B981" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sp-glow-am" cx="84%" cy="76%" r="44%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sp-prism-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="sp-prism-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="sp-card-border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <pattern id="sp-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas & Atmospheric Glow -->
+  <rect width="1280" height="640" fill="url(#sp-bg)"/>
+  <rect width="1280" height="640" fill="url(#sp-grid)"/>
+  <rect width="1280" height="640" fill="url(#sp-glow-em)"/>
+  <rect width="1280" height="640" fill="url(#sp-glow-am)"/>
+  <rect x="20" y="20" width="1240" height="600" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- LEFT HERO COLUMN -->
+  <g transform="translate(72, 74)">
+    <!-- Brand Mark + Name -->
+    <g>
+      <rect x="0" y="0" width="56" height="56" rx="14" fill="#14161B" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+      <polygon points="28,9 45,38 28,47" fill="url(#sp-prism-r)"/>
+      <polygon points="28,9 11,38 28,47" fill="url(#sp-prism-l)"/>
+      <polyline points="28,9 28,47" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1"/>
+      <circle cx="28" cy="28" r="2.4" fill="#FAFAFA"/>
+
+      <text x="74" y="41" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="36" font-weight="800" letter-spacing="-1" fill="#FAFAFA">Token<tspan fill="#34D399">Glass</tspan></text>
+    </g>
+
+    <!-- Privacy Badge Pill -->
+    <g transform="translate(0, 80)">
+      <rect x="0" y="0" width="388" height="32" rx="16" fill="#10B981" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.32" stroke-width="1"/>
+      <circle cx="18" cy="16" r="4" fill="#34D399"/>
+      <text x="32" y="20" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="0.4" fill="#A7F3D0">100% LOCAL · ZERO API KEYS · ZERO UPLOAD</text>
+    </g>
+
+    <!-- Main Headline -->
+    <text x="0" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#FAFAFA">See every AI token</text>
+    <text x="0" y="240" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#FAFAFA">you burned <tspan fill="#34D399">this year.</tspan></text>
+
+    <!-- Subcopy -->
+    <text x="0" y="292" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="19.5" font-weight="400" fill="#A1A1AA">Turn local AI coding logs into an interactive dashboard,</text>
+    <text x="0" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="19.5" font-weight="400" fill="#A1A1AA">terminal receipts, Wrapped posters &amp; GitHub README cards.</text>
+
+    <!-- CLI Command Pill -->
+    <g transform="translate(0, 364)">
+      <rect x="0" y="0" width="368" height="58" rx="14" fill="#12141A" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.5"/>
+      <text x="24" y="36" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="22" font-weight="700" fill="#34D399">$</text>
+      <text x="48" y="36" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="22" font-weight="700" fill="#FAFAFA">npx tokenglass</text>
+      <rect x="288" y="16" width="60" height="26" rx="8" fill="#10B981" fill-opacity="0.18"/>
+      <text x="318" y="33.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#34D399">MIT</text>
+    </g>
+
+    <!-- Supported Tools Strip -->
+    <g transform="translate(0, 456)">
+      <text x="0" y="14" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#71717A">SCANS YOUR LOCAL LOGS FROM</text>
+      <text x="0" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', system-ui, sans-serif" font-size="15.5" font-weight="600" fill="#D4D4D8">Claude Code  ·  Codex CLI  ·  Cursor  ·  Gemini CLI  ·  OpenCode  ·  Cline</text>
+    </g>
+  </g>
+
+  <!-- RIGHT VISUAL SHOWCASE CARD (Mini Obsidian Wrapped + Thermal Receipt Overlap) -->
+  <g transform="translate(700, 68)">
+    <!-- Back Card: Obsidian Wrapped Preview -->
+    <rect x="0" y="0" width="504" height="394" rx="22" fill="#111216" stroke="url(#sp-card-border)" stroke-width="1.5"/>
+    <rect x="22" y="20" width="168" height="26" rx="13" fill="#181A20" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="106" y="37" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#34D399">TOKENGLASS WRAPPED</text>
+
+    <rect x="308" y="20" width="174" height="26" rx="13" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.35"/>
+    <text x="395" y="37" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#FCD34D">MIDNIGHT ALCHEMIST</text>
+
+    <!-- Hero Metric -->
+    <text x="24" y="88" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.1" fill="#71717A">TOTAL TOKENS PROCESSED (365D)</text>
+    <text x="24" y="144" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="52" font-weight="800" letter-spacing="-1.5" fill="#FAFAFA">271.4M</text>
+
+    <!-- Cache Saved Pill -->
+    <rect x="24" y="162" width="318" height="34" rx="10" fill="#10B981" fill-opacity="0.15" stroke="#34D399" stroke-opacity="0.38"/>
+    <text x="183" y="183.5" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#34D399">CACHE SAVED $437 · 76.5% HIT</text>
+
+    <!-- Mini Heatmap Grid (13 cols x 4 rows — positioned cleanly to the left of floating receipt) -->
+    <g transform="translate(24, 216)">
+      <text x="0" y="10" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#71717A">ACTIVITY HEATMAP</text>
+      <g transform="translate(0, 20)">
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="14" height="14" rx="3" fill="#18181B"/>
+        <rect x="19" y="0" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="38" y="0" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="57" y="0" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="76" y="0" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="95" y="0" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="114" y="0" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="133" y="0" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="152" y="0" width="14" height="14" rx="3" fill="#18181B"/>
+        <rect x="171" y="0" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="190" y="0" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="209" y="0" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="228" y="0" width="14" height="14" rx="3" fill="#064E3B"/>
+        <!-- Row 2 -->
+        <rect x="0" y="19" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="19" y="19" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="38" y="19" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="57" y="19" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="76" y="19" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="95" y="19" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="114" y="19" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="133" y="19" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="152" y="19" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="171" y="19" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="190" y="19" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="209" y="19" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="228" y="19" width="14" height="14" rx="3" fill="#10B981"/>
+        <!-- Row 3 -->
+        <rect x="0" y="38" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="19" y="38" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="38" y="38" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="57" y="38" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="76" y="38" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="95" y="38" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="114" y="38" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="133" y="38" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="152" y="38" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="171" y="38" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="190" y="38" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="209" y="38" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="228" y="38" width="14" height="14" rx="3" fill="#34D399"/>
+        <!-- Row 4 -->
+        <rect x="0" y="57" width="14" height="14" rx="3" fill="#18181B"/>
+        <rect x="19" y="57" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="38" y="57" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="57" y="57" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="76" y="57" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="95" y="57" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="114" y="57" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="133" y="57" width="14" height="14" rx="3" fill="#34D399"/>
+        <rect x="152" y="57" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="171" y="57" width="14" height="14" rx="3" fill="#047857"/>
+        <rect x="190" y="57" width="14" height="14" rx="3" fill="#064E3B"/>
+        <rect x="209" y="57" width="14" height="14" rx="3" fill="#10B981"/>
+        <rect x="228" y="57" width="14" height="14" rx="3" fill="#F59E0B"/>
+      </g>
+    </g>
+
+    <!-- Model Mix Mini Bars (stays cleanly left of receipt) -->
+    <g transform="translate(24, 330)">
+      <rect x="0" y="0" width="124" height="8" rx="4" fill="#F59E0B"/>
+      <rect x="129" y="0" width="52" height="8" rx="4" fill="#10B981"/>
+      <rect x="186" y="0" width="34" height="8" rx="4" fill="#3B82F6"/>
+      <rect x="225" y="0" width="18" height="8" rx="4" fill="#818CF8"/>
+      <text x="0" y="26" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#A1A1AA">Claude 51% · OpenAI 22%</text>
+      <text x="0" y="44" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.5" fill="#71717A">Gemini 16% · DeepSeek 11%</text>
+    </g>
+
+    <!-- Foreground Floating Thermal Receipt Snippet -->
+    <g transform="translate(292, 198)">
+      <rect x="6" y="10" width="234" height="314" rx="8" fill="#000000" fill-opacity="0.55"/>
+      <!-- Paper body with serrated top/bottom edges -->
+      <path d="M0,12 L10,4 L20,12 L30,4 L40,12 L50,4 L60,12 L70,4 L80,12 L90,4 L100,12 L110,4 L120,12 L130,4 L140,12 L150,4 L160,12 L170,4 L180,12 L190,4 L200,12 L210,4 L220,12 L234,4 L234,306 L220,314 L210,306 L200,314 L190,306 L180,314 L170,306 L160,314 L150,306 L140,314 L130,306 L120,314 L110,306 L100,314 L90,306 L80,314 L70,306 L60,314 L50,306 L40,314 L30,306 L20,314 L10,306 L0,314 Z" fill="#FBF8F1"/>
+      <text x="117" y="40" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="13" font-weight="800" letter-spacing="1.1" fill="#18181B">TOKENGLASS MART</text>
+      <text x="117" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" fill="#71717A">ANNUAL AI TOKEN RECEIPT</text>
+      <line x1="18" y1="68" x2="216" y2="68" stroke="#18181B" stroke-dasharray="3 3" stroke-opacity="0.35"/>
+
+      <g font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="10.2" fill="#27272A">
+        <text x="18" y="92">CLAUDE SONNET 4.5</text>
+        <text x="216" y="92" text-anchor="end">$118.40</text>
+        <text x="18" y="114">CLAUDE OPUS 4.6</text>
+        <text x="216" y="114" text-anchor="end">$96.20</text>
+        <text x="18" y="136">GPT-5 CODEX</text>
+        <text x="216" y="136" text-anchor="end">$74.80</text>
+        <text x="18" y="158">GEMINI 2.5 PRO</text>
+        <text x="216" y="158" text-anchor="end">$58.60</text>
+      </g>
+
+      <line x1="18" y1="174" x2="216" y2="174" stroke="#18181B" stroke-dasharray="3 3" stroke-opacity="0.35"/>
+      <g font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="11" font-weight="700">
+        <text x="18" y="196" fill="#059669">CACHE COUPON</text>
+        <text x="216" y="196" text-anchor="end" fill="#059669">-$437.10</text>
+        <text x="18" y="220" font-size="13" fill="#18181B">EST. TOTAL</text>
+        <text x="216" y="220" text-anchor="end" font-size="13" fill="#18181B">$348.00</text>
+      </g>
+
+      <!-- Mini Barcode -->
+      <g transform="translate(34, 240)" fill="#18181B">
+        <rect x="0" y="0" width="3" height="28"/>
+        <rect x="6" y="0" width="1.5" height="28"/>
+        <rect x="11" y="0" width="4" height="28"/>
+        <rect x="19" y="0" width="2" height="28"/>
+        <rect x="24" y="0" width="1.5" height="28"/>
+        <rect x="30" y="0" width="5" height="28"/>
+        <rect x="39" y="0" width="2" height="28"/>
+        <rect x="44" y="0" width="3" height="28"/>
+        <rect x="51" y="0" width="1.5" height="28"/>
+        <rect x="57" y="0" width="4" height="28"/>
+        <rect x="65" y="0" width="2" height="28"/>
+        <rect x="71" y="0" width="3.5" height="28"/>
+        <rect x="79" y="0" width="1.5" height="28"/>
+        <rect x="85" y="0" width="5" height="28"/>
+        <rect x="94" y="0" width="2" height="28"/>
+        <rect x="100" y="0" width="3" height="28"/>
+        <rect x="107" y="0" width="1.5" height="28"/>
+        <rect x="113" y="0" width="4" height="28"/>
+        <rect x="121" y="0" width="2" height="28"/>
+        <rect x="127" y="0" width="4.5" height="28"/>
+        <rect x="136" y="0" width="2" height="28"/>
+        <rect x="142" y="0" width="3" height="28"/>
+        <rect x="149" y="0" width="1.5" height="28"/>
+        <rect x="155" y="0" width="4" height="28"/>
+        <rect x="162" y="0" width="2.5" height="28"/>
+      </g>
+      <text x="117" y="288" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', ui-monospace, monospace" font-size="9.5" font-weight="600" fill="#52525B">npx tokenglass</text>
+    </g>
+  </g>
+</svg>

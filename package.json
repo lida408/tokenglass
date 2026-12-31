@@ -1,0 +1,83 @@
+{
+  "name": "tokenglass",
+  "version": "0.1.0",
+  "description": "See every AI token you burned this year — 100% local, zero API keys, instant shareable receipts & Wrapped cards.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lida408/tokenglass.git"
+  },
+  "homepage": "https://github.com/lida408/tokenglass#readme",
+  "bugs": {
+    "url": "https://github.com/lida408/tokenglass/issues"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "tokens",
+    "analytics",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "opencode",
+    "cline",
+    "wrapped",
+    "cli",
+    "local-first"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "tokenglass": "./bin/tokenglass.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    },
+    "./types": {
+      "types": "./dist/types/report.d.ts",
+      "import": "./dist/types/report.js"
+    }
+  },
+  "files": [
+    "bin/tokenglass.js",
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/local-start.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
+    "dev:web": "vite",
+    "dev:cli": "tsx src/cli/index.ts",
+    "build:node": "tsc -p tsconfig.json",
+    "build:web": "vite build",
+    "build": "npm run build:node && npm run build:web",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.web.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview:web": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.9",
+    "@types/node": "^22.13.5",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "html-to-image": "^1.11.13",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwindcss": "^4.0.9",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3",
+    "vite": "^6.2.0",
+    "vitest": "^3.0.7"
+  }
+}

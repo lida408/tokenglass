@@ -1,0 +1,1986 @@
+/* TokenGlass — Southern Song Dynasty Exhibition Scroll.
+ * Warm Ding-ware ivory Xuan paper (#F4EFE5) by default; serene Pine-soot ink (#161817) in dark mode.
+ * ZERO Heiti / Sans-Serif. ZERO SaaS rounded card boxes. 100% horizontal layout, Arabic numerals only. */
+
+.tg-app {
+  --page: #F4EFE5;
+  --panel: #F6F2E8;
+  --layer: #ECE6D9;
+  --raised: #FAF7F0;
+  --rule: #C2B6A3;
+  --line: #DBD1C0;
+  --ink: #1E1D1B;
+  --secondary: #585249;
+  --muted: #7F786C;
+  --accent: #B63B2E;
+  --accent-hover: #9B3024;
+  --accent-text: #B63B2E;
+  --soft: rgba(182, 59, 46, 0.08);
+  --celadon: #356154;
+  --celadon-soft: #7EA398;
+  --celadon-mist: #C7D5CF;
+  --indigo: #395876;
+  --success: #2F6052;
+  --ochre: #9B7446;
+  --btn: #252421;
+  --btn-hover: #B63B2E;
+  --btn-ink: #F7F3EA;
+  --warn-bg: #F2E8D5;
+  --warn-border: #D4C19F;
+  --warn-ink: #724A22;
+
+  /* 5 Song ink-drop densities + matte cinnabar peak */
+  --heat0: rgba(196, 208, 202, 0.34);
+  --heat1: #CED9D4;
+  --heat2: #A2B3AC;
+  --heat3: #6C7570;
+  --heat4: #2E312F;
+  --heat5: #B63B2E;
+  --cell-edge: rgba(74, 65, 50, 0.08);
+
+  --sh: none;
+  --sh-float: 0 14px 36px -14px rgba(48, 40, 28, 0.22);
+  --font-heading: var(--tg-font-serif);
+  color-scheme: light;
+  min-height: 100dvh;
+  color: var(--ink);
+  background-color: var(--page);
+  background-image:
+    linear-gradient(180deg, rgba(244, 239, 229, 0.88) 0%, rgba(244, 239, 229, 0.72) 72%, rgba(199, 213, 207, 0.24) 100%),
+    url('../../assets/song/xuan-paper.jpg');
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  font-family: var(--tg-font-serif);
+  font-size: 14.5px;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  padding: 20px 24px 28px;
+}
+
+.dark .tg-app {
+  --page: #161817;
+  --panel: #1B1E1C;
+  --layer: #222624;
+  --raised: #262B28;
+  --rule: #3F4642;
+  --line: #2C322F;
+  --ink: #EFEAE0;
+  --secondary: #B1ACA2;
+  --muted: #848178;
+  --accent: #D25648;
+  --accent-hover: #E06658;
+  --accent-text: #DF6F61;
+  --soft: rgba(210, 86, 72, 0.14);
+  --celadon: #6DA696;
+  --celadon-soft: #88B4A7;
+  --celadon-mist: #2E3D38;
+  --indigo: #779CC2;
+  --success: #6DA696;
+  --ochre: #C99E6A;
+  --btn: #2A302D;
+  --btn-hover: #D25648;
+  --btn-ink: #EFEAE0;
+  --warn-bg: #241F18;
+  --warn-border: #4A3B27;
+  --warn-ink: #D8AF7E;
+
+  --heat0: rgba(136, 174, 162, 0.11);
+  --heat1: #2F3D39;
+  --heat2: #4A605A;
+  --heat3: #7D948D;
+  --heat4: #CFCBC1;
+  --heat5: #D25648;
+  --cell-edge: rgba(239, 234, 224, 0.06);
+
+  --sh: none;
+  --sh-float: 0 18px 46px -12px rgba(0, 0, 0, 0.68);
+  color-scheme: dark;
+  background-color: var(--page);
+  background-image:
+    radial-gradient(ellipse 80% 45% at 50% 0%, rgba(109, 166, 150, 0.055), transparent 70%),
+    linear-gradient(180deg, #161817 0%, #141716 100%);
+}
+
+.tg-app ::selection {
+  background: var(--accent);
+  color: #FAF3E8;
+}
+
+.tg-app h1,
+.tg-app h2,
+.tg-app h3,
+.tg-app p {
+  margin: 0;
+}
+
+.tg-app h1,
+.tg-app h2,
+.tg-app h3 {
+  font-family: var(--tg-font-serif);
+  font-weight: 500;
+}
+
+.tg-app button,
+.tg-app select {
+  cursor: pointer;
+  font-family: var(--tg-font-serif);
+}
+
+.tg-app button {
+  transition: background-color 0.16s, color 0.16s, border-color 0.16s, opacity 0.16s;
+}
+
+.tg-app button:disabled {
+  cursor: default;
+  opacity: 0.42;
+}
+
+.tg-app :focus-visible,
+.tg-app .tg-field:focus-within,
+.tg-app .tg-inline-select:focus-within {
+  outline: 1.5px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.tg-app button svg {
+  flex: none;
+}
+
+/* Song Dynasty Woodblock Double Outer Border Frame (雕版双边栏) */
+.tg-scroll-frame {
+  position: relative;
+  max-width: 1320px;
+  margin-inline: auto;
+  border: 1px solid var(--rule);
+  padding: 5px;
+  background: color-mix(in srgb, var(--page) 86%, transparent);
+}
+
+.tg-scroll-inner {
+  border: 1px solid var(--line);
+  padding: 0 clamp(22px, 3.6vw, 48px) 24px;
+  min-height: calc(100dvh - 60px);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtle corner register accents echoing Song woodblock plates */
+.tg-scroll-frame::before,
+.tg-scroll-frame::after {
+  content: '';
+  position: absolute;
+  inset: -1px;
+  pointer-events: none;
+  border: 1px solid transparent;
+}
+
+/* Song Hair-Thin Double Horizontal Rule */
+.tg-double-rule {
+  width: 100%;
+  height: 4px;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--line);
+  flex: none;
+}
+
+.tg-app .tg-max {
+  width: 100%;
+  margin-inline: auto;
+}
+
+/* Top Navigation Bar (Horizontal Songti + Classical Serif, Zero Seals) */
+.tg-app .tg-top {
+  position: relative;
+  z-index: 15;
+  background: transparent;
+}
+
+.tg-nav,
+.tg-brand,
+.tg-nav-links,
+.tg-actions,
+.tg-nav-selectors,
+.tg-inline-select,
+.tg-icon,
+.tg-primary,
+.tg-filters,
+.tg-field,
+.tg-head-title,
+.tg-block-head,
+.tg-info,
+.tg-stat-head,
+.tg-chart-label,
+.tg-axis,
+.tg-heat-footer,
+.tg-day-data,
+.tg-scale,
+.tg-chart-note,
+.tg-pages,
+.tg-bottom,
+.tg-bottom-left,
+.tg-scroll-control,
+.tg-match,
+.tg-banner,
+.tg-message > div,
+.tg-rank-controls {
+  display: flex;
+  align-items: center;
+}
+
+.tg-app .tg-nav {
+  min-height: 66px;
+  gap: 20px;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+.tg-brand {
+  gap: 12px;
+  padding: 4px 0;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.tg-brand-title {
+  font-family: var(--tg-font-serif);
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.tg-brand-year {
+  font-family: var(--tg-font-num);
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  color: var(--secondary);
+  padding-top: 2px;
+}
+
+.tg-nav-links {
+  gap: 14px;
+  justify-content: center;
+  flex-wrap: nowrap;
+}
+
+.tg-nav-links button {
+  position: relative;
+  padding: 8px 2px;
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--secondary);
+  white-space: nowrap;
+}
+
+.tg-nav-links button:hover,
+.tg-nav-links button[aria-current] {
+  color: var(--ink);
+}
+
+.tg-nav-links button[aria-current] {
+  font-weight: 600;
+}
+
+.tg-nav-links button[aria-current]::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 2px;
+  height: 1.5px;
+  background: var(--accent);
+}
+
+.tg-nav-sep {
+  color: var(--rule);
+  font-family: var(--tg-font-num);
+  font-size: 14px;
+  user-select: none;
+}
+
+.tg-actions {
+  gap: 6px;
+}
+
+.tg-nav-selectors {
+  gap: 14px;
+  margin-right: 6px;
+}
+
+.tg-inline-select {
+  position: relative;
+  gap: 4px;
+  padding: 4px 2px;
+  font-size: 14px;
+  color: var(--ink);
+  border-bottom: 1px solid transparent;
+  white-space: nowrap;
+  transition: border-color 0.16s, color 0.16s;
+}
+
+.tg-inline-select:hover {
+  border-bottom-color: var(--rule);
+}
+
+.tg-inline-select svg {
+  color: var(--muted);
+  stroke-width: 1.6;
+}
+
+.tg-inline-select select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  appearance: none;
+}
+
+.tg-inline-btn {
+  padding: 4px 8px;
+  font-size: 13px;
+  color: var(--secondary);
+  border: 1px solid var(--line);
+}
+
+.tg-inline-btn:hover {
+  color: var(--ink);
+  border-color: var(--rule);
+}
+
+.tg-nav-menu {
+  position: relative;
+}
+
+.tg-icon {
+  width: 30px;
+  height: 30px;
+  justify-content: center;
+  color: var(--secondary);
+  border-radius: 3px;
+}
+
+.tg-icon svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 1.55;
+}
+
+.tg-icon:hover,
+.tg-icon[aria-expanded='true'] {
+  background: var(--layer);
+  color: var(--ink);
+}
+
+.tg-icon[aria-pressed='true'] {
+  color: var(--accent-text);
+  background: var(--soft);
+}
+
+/* Matte Ink Export CTA */
+.tg-primary {
+  height: 30px;
+  padding: 0 13px;
+  gap: 6px;
+  justify-content: center;
+  background: var(--btn);
+  color: var(--btn-ink);
+  border: 1px solid color-mix(in srgb, var(--rule) 55%, transparent);
+  border-radius: 2px;
+  font-size: 13.5px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.tg-primary:hover:not(:disabled) {
+  background: var(--btn-hover);
+  color: #FAF3E8;
+}
+
+.tg-nav-menu > .tg-primary {
+  margin-left: 4px;
+}
+
+.tg-app .tg-popup {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  min-width: 214px;
+  padding: 6px;
+  background: var(--raised);
+  box-shadow: var(--sh-float);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  z-index: 30;
+}
+
+.tg-popup button {
+  width: 100%;
+  height: 36px;
+  padding: 0 11px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  color: var(--secondary);
+  border-radius: 2px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.tg-popup button svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 1.6;
+}
+
+.tg-popup button svg:nth-child(2) {
+  margin-left: auto;
+  color: var(--accent-text);
+}
+
+.tg-popup button:hover:not(:disabled) {
+  background: var(--layer);
+  color: var(--ink);
+}
+
+.tg-popup .tg-mobile-item {
+  display: none;
+}
+
+.tg-app .tg-popup p {
+  font-size: 11.5px;
+  color: var(--muted);
+  padding: 8px 10px 4px;
+  line-height: 1.65;
+  border-top: 1px solid var(--line);
+  margin-top: 4px;
+}
+
+/* Mobile-only filter bar (desktop selectors sit inline inside header) */
+.tg-mobile-filters {
+  display: none;
+  padding: 12px 0 4px;
+}
+
+.tg-filters {
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tg-field {
+  position: relative;
+  gap: 8px;
+  padding: 0 11px;
+  height: 32px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-size: 13px;
+  white-space: nowrap;
+  color: var(--secondary);
+}
+
+.tg-field span {
+  color: var(--ink);
+  text-overflow: ellipsis;
+  overflow: hidden;
+  max-width: 150px;
+}
+
+.tg-field:hover {
+  background: var(--layer);
+  border-color: var(--rule);
+  color: var(--ink);
+}
+
+.tg-field select {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  appearance: none;
+}
+
+.tg-field.tg-refresh {
+  justify-content: center;
+  width: 32px;
+  padding: 0;
+}
+
+.tg-mobile-saves {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+/* Main Scroll Body */
+.tg-app .tg-main {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0;
+  gap: 0;
+}
+
+/* Preserve clean flat Song mat for Moments Studio / dialogs / empty states */
+.tg-app .tg-panel {
+  background: color-mix(in srgb, var(--panel) 84%, transparent);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 24px 28px;
+  min-width: 0;
+}
+
+/* Open Asymmetric Hero (Matches proof-07-webui.jpg) */
+.tg-summary {
+  padding: 0;
+}
+
+.tg-summary-top {
+  display: grid;
+  grid-template-columns: minmax(0, 48%) minmax(0, 52%);
+  gap: clamp(24px, 3.6vw, 52px);
+  align-items: center;
+  padding: clamp(26px, 3.2vw, 40px) 0 clamp(22px, 2.6vw, 32px);
+}
+
+.tg-volume {
+  min-width: 0;
+}
+
+.tg-total {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  line-height: 1.04;
+  color: var(--ink);
+}
+
+.tg-total-num {
+  font-family: var(--tg-font-num);
+  font-size: clamp(50px, 5.2vw, 76px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-variant-numeric: proportional-nums;
+}
+
+.tg-total-zh-unit {
+  font-family: var(--tg-font-serif);
+  font-size: clamp(32px, 3.2vw, 46px);
+  font-weight: 500;
+  margin-left: 0.18em;
+  color: var(--ink);
+}
+
+/* User red-circle edit: "换成小字号" — distinctly smaller refined classical serif */
+.tg-total-token-unit {
+  font-family: var(--tg-font-num);
+  font-size: clamp(18px, 1.75vw, 24px);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  margin-left: 0.45em;
+  color: var(--secondary);
+}
+
+.tg-lede {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tg-lede-books {
+  font-family: var(--tg-font-serif);
+  font-size: clamp(15px, 1.28vw, 17px);
+  font-weight: 500;
+  line-height: 1.55;
+  color: var(--ink);
+  letter-spacing: 0.02em;
+}
+
+.tg-lede-realm {
+  font-family: var(--tg-font-serif);
+  font-size: clamp(14px, 1.15vw, 15.5px);
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--secondary);
+  letter-spacing: 0.015em;
+}
+
+.tg-hero-foot {
+  margin-top: 18px;
+  padding-top: 13px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tg-hero-tools {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: var(--tg-font-num);
+  font-size: 13.5px;
+  color: var(--secondary);
+  letter-spacing: 0.01em;
+}
+
+.tg-hero-tools b {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.tg-dot-sep {
+  color: var(--rule);
+}
+
+.tg-hero-tools-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  opacity: 0.62;
+  transition: opacity 0.18s ease;
+}
+
+.tg-volume:hover .tg-hero-tools-actions,
+.tg-hero-tools-actions:focus-within {
+  opacity: 1;
+}
+
+.tg-info {
+  color: var(--muted);
+  padding: 4px;
+}
+
+.tg-info:hover {
+  color: var(--accent-text);
+}
+
+/* Open Unboxed 4-Metric Strip */
+.tg-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  padding: 18px 0 22px;
+}
+
+.tg-stat {
+  padding-left: clamp(18px, 2.4vw, 34px);
+  padding-right: 12px;
+  border-left: 1px solid var(--line);
+  min-width: 0;
+}
+
+.tg-stat:first-child {
+  padding-left: 0;
+  border-left: 0;
+}
+
+.tg-stat-head {
+  font-size: 13px;
+  color: var(--secondary);
+  gap: 6px;
+  white-space: nowrap;
+}
+
+.tg-stat-head svg {
+  color: var(--celadon);
+}
+
+.tg-stat > strong {
+  display: block;
+  font-family: var(--tg-font-num);
+  font-size: clamp(24px, 2.15vw, 30px);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 7px 0 4px;
+  white-space: nowrap;
+}
+
+.tg-stat > strong small {
+  font-family: var(--tg-font-serif);
+  font-size: 0.52em;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--secondary);
+  margin: 0 5px 0 4px;
+}
+
+.tg-stat-detail {
+  display: block;
+  font-family: var(--tg-font-num);
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+.tg-single-day {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.tg-single-day span {
+  font-size: 12.5px;
+  color: var(--secondary);
+}
+
+.tg-single-day b {
+  display: block;
+  font-family: var(--tg-font-num);
+  font-size: 22px;
+  font-weight: 500;
+  margin-top: 6px;
+}
+
+/* Song Dynasty Translucent Celadon Mountain Trend Chart */
+.tg-trend {
+  min-width: 0;
+  position: relative;
+}
+
+.tg-trend .tg-plot {
+  position: relative;
+  overflow: visible;
+}
+
+.tg-trend-mist {
+  position: absolute;
+  inset: 6px 4px 10px 4px;
+  pointer-events: none;
+  background-image: url('../../assets/song/mountains-mist.jpg');
+  background-size: 100% 100%;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  opacity: 0.24;
+  mix-blend-mode: multiply;
+  -webkit-mask-image:
+    linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 20%, #000 84%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent 0%, #000 12%, #000 88%, transparent 100%),
+    linear-gradient(to bottom, transparent 0%, #000 20%, #000 84%, transparent 100%);
+  mask-composite: intersect;
+}
+
+.dark .tg-trend-mist {
+  opacity: 0.1;
+  mix-blend-mode: screen;
+  filter: invert(1) hue-rotate(180deg) saturate(0.75);
+}
+
+.tg-plot canvas {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 148px;
+  cursor: crosshair;
+  touch-action: pan-y;
+}
+
+.tg-trend.ribbon .tg-plot canvas {
+  height: 178px;
+}
+
+.tg-peak-callout {
+  position: absolute;
+  top: 2px;
+  z-index: 2;
+  transform: translateX(-50%);
+  pointer-events: none;
+  font-family: var(--tg-font-num);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--ink);
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+
+.tg-axis,
+.tg-chart-label,
+.tg-chart-note {
+  color: var(--muted);
+  font-size: 12.5px;
+  gap: 10px;
+}
+
+.tg-chart-label {
+  margin-bottom: 6px;
+  justify-content: space-between;
+}
+
+.tg-chart-label span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--secondary);
+}
+
+.tg-chart-label span:first-child::before {
+  content: '';
+  background: var(--celadon);
+  width: 14px;
+  height: 1.5px;
+}
+
+.tg-axis {
+  margin-top: 4px;
+  padding: 0 4px;
+  justify-content: space-between;
+  font-family: var(--tg-font-num);
+  font-size: 12.5px;
+  color: var(--secondary);
+}
+
+.tg-flyout {
+  pointer-events: none;
+  position: absolute;
+  top: -8px;
+  z-index: 4;
+  transform: translateX(-50%);
+  background: var(--raised);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: 7px 12px;
+  white-space: nowrap;
+  font-size: 12px;
+  color: var(--secondary);
+  box-shadow: var(--sh-float);
+}
+
+.tg-flyout strong {
+  display: block;
+  font-family: var(--tg-font-num);
+  color: var(--ink);
+  font-size: 14.5px;
+  margin-top: 2px;
+  font-weight: 500;
+}
+
+.tg-flyout small {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.tg-trend:not(.ribbon) {
+  margin-top: 16px;
+}
+
+.tg-chart-note {
+  margin-top: 12px;
+  justify-content: space-between;
+}
+
+/* Open Section Headers */
+.tg-section {
+  padding: 0;
+}
+
+.tg-block-head {
+  gap: 14px;
+  justify-content: space-between;
+}
+
+.tg-activity-head,
+.tg-hours-head {
+  padding-top: 22px;
+}
+
+.tg-block-head h2 {
+  font-family: var(--tg-font-serif);
+  font-weight: 500;
+  font-size: clamp(17px, 1.35vw, 19.5px);
+  line-height: 1.4;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+}
+
+.tg-head-title {
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tg-head-title > span {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+/* Hairline Song Tab Switcher (Replaces Grey Pill Box) */
+.tg-segments {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+}
+
+.tg-segments button {
+  position: relative;
+  padding: 3px 2px;
+  font-size: 13px;
+  white-space: nowrap;
+  line-height: 1.5;
+  color: var(--muted);
+  font-weight: 400;
+  border: 0;
+  border-bottom: 1.5px solid transparent;
+  background: transparent;
+}
+
+.tg-segments button:hover {
+  color: var(--ink);
+}
+
+.tg-segments button[aria-pressed='true'] {
+  color: var(--ink);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+.tg-app .tg-takeaway {
+  margin-top: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--secondary);
+}
+
+/* Open Unboxed Song Ink-Drop Circular Calendar */
+.tg-activity {
+  padding-bottom: 24px;
+}
+
+.tg-heat-shell {
+  display: flex;
+  align-items: stretch;
+  margin-top: 14px;
+}
+
+.tg-heat-scroll {
+  flex: 1;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.tg-heat-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.tg-heat {
+  display: grid;
+  column-gap: clamp(4px, 0.45vw, 7px);
+  row-gap: clamp(4px, 0.45vw, 7px);
+  grid-template-rows: 20px repeat(7, clamp(12px, 1.18vw, 15px)) 28px;
+  align-items: center;
+  justify-items: center;
+  position: relative;
+}
+
+.tg-peak-day-tag {
+  font-family: var(--tg-font-num);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ink);
+  white-space: nowrap;
+  align-self: end;
+  padding-bottom: 2px;
+  z-index: 2;
+}
+
+.tg-month-guide {
+  justify-self: start;
+  align-self: stretch;
+  width: 1px;
+  margin-left: -3px;
+  background: color-mix(in srgb, var(--rule) 52%, transparent);
+  pointer-events: none;
+}
+
+.tg-heat-baseline {
+  align-self: start;
+  justify-self: stretch;
+  height: 1px;
+  margin-top: 4px;
+  background: var(--line);
+  pointer-events: none;
+}
+
+.tg-month {
+  justify-self: start;
+  align-self: end;
+  width: max-content;
+  white-space: nowrap;
+  font-family: var(--tg-font-num);
+  font-size: 12px;
+  color: var(--secondary);
+  padding-top: 8px;
+}
+
+/* Circular Song Ink-Wash Dots */
+.tg-app .tg-ink-dot,
+.tg-app .tg-hour-dot,
+.tg-app .tg-ink-dot-legend {
+  border-radius: 50%;
+  background: var(--heat0);
+  box-shadow: inset 0 0 0 1px var(--cell-edge);
+}
+
+.tg-app .tg-ink-dot {
+  width: clamp(11px, 1.1vw, 14px);
+  height: clamp(11px, 1.1vw, 14px);
+  padding: 0;
+  border: 0;
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.tg-app .tg-ink-dot:hover {
+  transform: scale(1.22);
+}
+
+.tg-app [data-level='1'] {
+  background: radial-gradient(circle at 42% 38%, color-mix(in srgb, var(--heat1) 82%, #fff), var(--heat1));
+}
+
+.tg-app [data-level='2'] {
+  background: radial-gradient(circle at 42% 38%, color-mix(in srgb, var(--heat2) 86%, #fff), var(--heat2));
+}
+
+.tg-app [data-level='3'] {
+  background: radial-gradient(circle at 42% 38%, color-mix(in srgb, var(--heat3) 88%, #fff), var(--heat3));
+}
+
+.tg-app [data-level='4'] {
+  background: radial-gradient(circle at 40% 35%, color-mix(in srgb, var(--heat4) 84%, #6a6d6a), var(--heat4));
+}
+
+.tg-app [data-level='5'] {
+  background: radial-gradient(circle at 40% 36%, color-mix(in srgb, var(--heat5) 86%, #e88e80), var(--heat5));
+  box-shadow: 0 0 0 1.5px color-mix(in srgb, var(--heat5) 28%, transparent);
+}
+
+.tg-app button[data-level]:focus-visible,
+.tg-app button[data-level].is-focused {
+  outline: 0;
+  box-shadow: 0 0 0 2px var(--page), 0 0 0 3.5px var(--ink);
+}
+
+.tg-heat-footer {
+  min-height: 22px;
+  margin-top: 12px;
+  font-size: 12.5px;
+  color: var(--muted);
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.tg-day-data {
+  gap: 10px;
+  flex: 1;
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+
+.tg-day-data strong {
+  font-family: var(--tg-font-num);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.tg-prompt {
+  margin-left: 6px;
+}
+
+.tg-scale {
+  gap: 5px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+
+.tg-scale i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+}
+
+.tg-scroll-control,
+.tg-pages {
+  gap: 7px;
+}
+
+.tg-scroll-control button,
+.tg-pages button {
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  color: var(--secondary);
+}
+
+.tg-scroll-control button:hover:not(:disabled),
+.tg-pages button:hover:not(:disabled) {
+  background: var(--layer);
+  color: var(--ink);
+  border-color: var(--rule);
+}
+
+.tg-app .tg-undated {
+  color: var(--secondary);
+  font-size: 12px;
+  margin: 10px 0 0;
+  line-height: 1.6;
+}
+
+/* Source Line (Unboxed Song Ledger Divider) */
+.tg-source-line {
+  padding: 0;
+}
+
+.tg-source-line-inner {
+  padding: 18px 0 6px;
+}
+
+.tg-source-line .tg-inline {
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.tg-source-line h2 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+}
+
+.tg-app .tg-source-line p {
+  margin-top: 6px;
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--secondary);
+  max-width: 96ch;
+}
+
+.tg-source-line strong {
+  font-family: var(--tg-font-num);
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.tg-source-tag {
+  font-size: 11.5px;
+  color: var(--accent-text);
+  border: 1px solid color-mix(in srgb, var(--accent) 34%, transparent);
+  padding: 1px 8px;
+  border-radius: 2px;
+  white-space: nowrap;
+}
+
+/* Open Two-Column Monograph (Separated by ONE Razor-Thin Vertical Song Hairline) */
+.tg-lower-wrap {
+  padding: 0;
+}
+
+.tg-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr);
+  gap: 0;
+  padding: 24px 0 26px;
+}
+
+.tg-monograph-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.tg-rank {
+  padding-right: clamp(22px, 3vw, 42px);
+}
+
+.tg-composition {
+  padding-left: clamp(22px, 3vw, 42px);
+  border-left: 1px solid var(--line);
+}
+
+.tg-rank-controls {
+  gap: 6px;
+}
+
+.tg-search-btn {
+  width: 26px;
+  height: 26px;
+}
+
+.tg-search-bar {
+  margin-top: 12px;
+}
+
+.tg-search-bar input {
+  width: 100%;
+  height: 32px;
+  padding: 0 10px;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  background: var(--raised);
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.tg-search-bar input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+/* Left Column: Tapered Mineral Watercolor Ink-Brush Model List */
+.tg-brush-list {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-height: 204px;
+}
+
+.tg-brush-row {
+  display: grid;
+  grid-template-columns: minmax(150px, 1.05fr) minmax(90px, 1.35fr) auto;
+  align-items: center;
+  gap: 14px;
+  padding: 4px 0;
+  transition: background-color 0.14s ease;
+}
+
+.tg-brush-row:hover {
+  background: color-mix(in srgb, var(--celadon-mist) 18%, transparent);
+}
+
+.tg-brush-label {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.tg-brush-name {
+  font-family: var(--tg-font-serif);
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tg-brush-vol {
+  font-family: var(--tg-font-num);
+  font-size: 13px;
+  color: var(--secondary);
+  flex: none;
+}
+
+.tg-brush-track {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  height: 14px;
+}
+
+.tg-brush-svg {
+  display: block;
+  width: 100%;
+  height: 12px;
+  overflow: visible;
+}
+
+.tg-brush-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  justify-content: flex-end;
+  font-family: var(--tg-font-num);
+  font-size: 12.5px;
+  color: var(--secondary);
+  white-space: nowrap;
+}
+
+.tg-brush-meta small {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.tg-no-match {
+  padding: 42px 12px;
+  color: var(--secondary);
+  text-align: center;
+  font-size: 13.5px;
+  line-height: 1.7;
+}
+
+.tg-pages {
+  margin-top: auto;
+  padding-top: 16px;
+  font-family: var(--tg-font-num);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.tg-pages > span:first-child {
+  margin-right: auto;
+}
+
+.tg-page-num {
+  padding: 0 2px;
+}
+
+/* Right Column: Dual-Analogy API Valuation & Cache Savings */
+.tg-comp-actions {
+  gap: 4px;
+}
+
+.tg-valuation-stack {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tg-val-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tg-val-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.tg-val-kicker {
+  font-size: 14px;
+  color: var(--secondary);
+  letter-spacing: 0.02em;
+}
+
+.tg-val-figure {
+  font-family: var(--tg-font-num);
+  font-size: clamp(29px, 2.65vw, 38px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+}
+
+.tg-val-jade {
+  color: var(--success);
+}
+
+.tg-val-analogy {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--secondary);
+}
+
+.tg-val-strokes {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 4px 0 6px;
+  max-width: 94%;
+}
+
+.tg-val-strokes .tg-brush-svg {
+  height: 7.5px;
+}
+
+/* Compact Token Mix Breakdown */
+.tg-mix-compact {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 20px;
+}
+
+.tg-mix-row {
+  display: grid;
+  grid-template-columns: 8px minmax(52px, 1fr) auto 44px;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 2px;
+  font-size: 12.5px;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+}
+
+.tg-mix-row.is-active,
+.tg-mix-row:hover {
+  color: var(--ink);
+}
+
+.tg-mix-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.tg-mix-name {
+  text-align: left;
+  color: var(--secondary);
+}
+
+.tg-mix-val {
+  font-family: var(--tg-font-num);
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.tg-mix-pct {
+  font-family: var(--tg-font-num);
+  font-size: 12px;
+}
+
+/* Open Unboxed 5-Metric Local Stats Strip */
+.tg-small-stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid var(--line);
+  padding: 20px 0 22px;
+  position: relative;
+}
+
+.tg-small-stats > div {
+  font-size: 12.5px;
+  color: var(--secondary);
+  min-width: 0;
+}
+
+.tg-small-stats > div > span {
+  white-space: nowrap;
+}
+
+.tg-small-stats > div + div {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(16px, 2.2vw, 36px);
+}
+
+.tg-small-stats strong {
+  display: block;
+  font-family: var(--tg-font-num);
+  font-size: clamp(20px, 1.8vw, 25px);
+  font-weight: 400;
+  line-height: 1.25;
+  color: var(--ink);
+  margin-top: 5px;
+}
+
+/* Open Unboxed Circadian Rhythm Section */
+.tg-hours {
+  padding-bottom: 24px;
+}
+
+.tg-hour-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.tg-hour-grid {
+  display: grid;
+  min-width: 540px;
+  grid-template-columns: 44px repeat(24, minmax(14px, 1fr));
+  grid-auto-rows: 20px;
+  gap: 5px 6px;
+  color: var(--muted);
+  font-family: var(--tg-font-num);
+  font-size: 11.5px;
+  align-items: center;
+  justify-items: center;
+}
+
+.tg-hour-row {
+  display: contents;
+}
+
+.tg-hour-day {
+  justify-self: start;
+  font-family: var(--tg-font-serif);
+  color: var(--secondary);
+  font-size: 12px;
+}
+
+.tg-hour-tick {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.tg-app .tg-hour-dot {
+  width: 13px;
+  height: 13px;
+  padding: 0;
+  border: 0;
+  transition: transform 0.14s ease;
+}
+
+.tg-app .tg-hour-dot:hover {
+  transform: scale(1.24);
+}
+
+.tg-hour-detail {
+  font-family: var(--tg-font-num);
+  color: var(--secondary);
+  font-size: 12.5px;
+}
+
+/* Bottom Colophon Footer (Matches proof-07-webui.jpg without cluttered source badge) */
+.tg-bottom {
+  margin-top: auto;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-family: var(--tg-font-num);
+  font-size: 13px;
+  color: var(--secondary);
+}
+
+.tg-bottom-left {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.tg-colophon-dates {
+  letter-spacing: 0.03em;
+  color: var(--secondary);
+}
+
+.tg-bottom-source-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--tg-font-serif);
+  font-size: 12.5px;
+  color: var(--muted);
+  border-bottom: 1px solid transparent;
+  padding-bottom: 1px;
+}
+
+.tg-bottom-source-btn:hover {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent);
+}
+
+.tg-colophon-repo {
+  font-family: var(--tg-font-num);
+  font-size: 13.5px;
+  letter-spacing: 0.02em;
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+.tg-colophon-repo:hover {
+  color: var(--ink);
+}
+
+/* Banners & Notices */
+.tg-banner {
+  gap: 10px;
+  color: var(--secondary);
+  font-size: 13px;
+  text-align: left;
+  padding: 10px 0 0;
+}
+
+.tg-banner svg {
+  color: var(--accent-text);
+}
+
+.tg-notice-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 2px;
+  border: 1px solid var(--warn-border);
+  background: var(--warn-bg);
+  color: var(--warn-ink);
+  font-size: 12.5px;
+  line-height: 1.55;
+  text-align: left;
+  width: 100%;
+}
+
+.tg-notice-banner > span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tg-notice-banner > strong {
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+.tg-app .tg-muted {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.tg-app .tg-message {
+  min-height: 320px;
+  margin: 24px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  color: var(--secondary);
+  line-height: 1.75;
+}
+
+.tg-message > div {
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.tg-message h2 {
+  font-size: 22px;
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.tg-message > svg {
+  color: var(--accent-text);
+}
+
+/* Source Dialog (Song Archival Monograph Modal) */
+.tg-dialog {
+  padding: 0;
+  color: var(--ink);
+  background: var(--page);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  margin: auto;
+  max-height: 88dvh;
+  max-width: calc(100% - 24px);
+  width: 660px;
+  overscroll-behavior: contain;
+  box-shadow: var(--sh-float);
+  font-family: var(--tg-font-serif);
+}
+
+.tg-dialog::backdrop {
+  background: rgba(24, 22, 18, 0.5);
+  backdrop-filter: blur(4px);
+}
+
+.tg-dialog-body {
+  padding: 0 28px 28px;
+}
+
+.tg-dialog .tg-block-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 16px 0;
+  background: var(--page);
+  border-bottom: 1px solid var(--rule);
+}
+
+.tg-dialog h2 {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.tg-dialog h2 svg {
+  color: var(--accent-text);
+}
+
+.tg-source-section {
+  padding-top: 22px;
+}
+
+.tg-source-section h3 {
+  font-weight: 600;
+  font-size: 16.5px;
+  letter-spacing: 0.02em;
+}
+
+.tg-app .tg-source-section p {
+  margin-top: 8px;
+  color: var(--secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.tg-source-section dl,
+.tg-source-section table {
+  width: 100%;
+  margin: 12px 0;
+  border-block: 1px solid var(--rule);
+  font-size: 13px;
+  color: var(--secondary);
+  text-align: right;
+}
+
+.tg-source-section table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.tg-source-section dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 7px 2px;
+}
+
+.tg-source-section dl > div + div {
+  border-top: 1px solid var(--line);
+}
+
+.tg-source-section dt,
+.tg-source-section td:first-child,
+.tg-source-section th:first-child {
+  text-align: left;
+}
+
+.tg-source-section dd {
+  color: var(--ink);
+  font-family: var(--tg-font-num);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.tg-source-section th {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.tg-source-section th,
+.tg-source-section td {
+  padding: 8px 2px;
+}
+
+.tg-source-section td {
+  border-top: 1px solid var(--line);
+}
+
+.tg-source-section td:not(:first-child) {
+  color: var(--ink);
+  font-family: var(--tg-font-num);
+}
+
+.tg-source-section td small {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.tg-match {
+  justify-content: end;
+  gap: 3px;
+  color: var(--success);
+}
+
+.tg-spin {
+  animation: tg-spin 1.4s linear infinite;
+}
+
+@keyframes tg-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Subtle harmonisation of SaveSquare triggers on open Xuan paper */
+.tg-app .tg-trend-slot > .tg-square {
+  top: -2px;
+  opacity: 0.52;
+}
+
+.tg-app .tg-trend-slot:hover > .tg-square,
+.tg-app .tg-trend-slot > .tg-square:focus-visible {
+  opacity: 1;
+}
+
+.tg-app .tg-stat-group > .tg-square {
+  top: 16px;
+  right: 0;
+  opacity: 0.52;
+}
+
+.tg-app .tg-stat-group:hover > .tg-square,
+.tg-app .tg-stat-group > .tg-square:focus-visible {
+  opacity: 1;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1140px) {
+  .tg-nav-selectors {
+    display: none;
+  }
+  .tg-mobile-filters {
+    display: block;
+  }
+  .tg-brush-row {
+    grid-template-columns: minmax(136px, 1fr) minmax(72px, 1.1fr) auto;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 960px) {
+  .tg-app {
+    padding: 12px 14px 20px;
+  }
+  .tg-scroll-inner {
+    padding: 0 20px 20px;
+  }
+  .tg-summary-top {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px 0 20px;
+  }
+  .tg-lower {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .tg-rank {
+    padding-right: 0;
+  }
+  .tg-composition {
+    padding-left: 0;
+    padding-top: 24px;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .tg-stats {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 18px;
+  }
+  .tg-stat:nth-child(odd) {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .tg-small-stats {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 16px;
+  }
+  .tg-small-stats > div:nth-child(4) {
+    border-left: 0;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .tg-app {
+    padding: 8px;
+  }
+  .tg-scroll-frame {
+    padding: 3px;
+  }
+  .tg-scroll-inner {
+    padding: 0 14px 18px;
+  }
+  .tg-app .tg-nav {
+    flex-wrap: wrap;
+    row-gap: 6px;
+    padding: 8px 0;
+  }
+  .tg-nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 10px;
+    padding-top: 4px;
+    border-top: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
+    overflow-x: auto;
+  }
+  .tg-nav-links button {
+    font-size: 13.5px;
+  }
+  .tg-brand-title {
+    font-size: 20px;
+  }
+  .tg-brand-year {
+    font-size: 14px;
+  }
+  .tg-theme,
+  .tg-priv {
+    display: none;
+  }
+  .tg-popup .tg-mobile-item {
+    display: flex;
+  }
+  .tg-total-num {
+    font-size: clamp(42px, 11vw, 56px);
+  }
+  .tg-total-zh-unit {
+    font-size: clamp(26px, 6.5vw, 34px);
+  }
+  .tg-total-token-unit {
+    font-size: 16px;
+  }
+  .tg-mix-compact {
+    grid-template-columns: 1fr;
+  }
+  .tg-brush-row {
+    grid-template-columns: minmax(120px, 1fr) minmax(60px, 0.9fr) auto;
+    gap: 8px;
+  }
+  .tg-small-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tg-small-stats > div:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+  .tg-small-stats > div:nth-child(4) {
+    border-left: 1px solid var(--line);
+    padding-left: 14px;
+  }
+  .tg-prompt {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tg-app * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

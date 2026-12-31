@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <title>赛博修仙 2026 · TokenGlass 用量长卷</title>
+    <meta
+      name="description"
+      content="把一年里与 AI 的往来，整理成一卷看得懂的宋韵用量档案。全程在本机完成，无需密钥。A Song-edition archive of your year with AI, compiled entirely on your own machine."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23B63B2E'/%3E%3Crect x='3.5' y='3.5' width='25' height='25' rx='2.5' fill='none' stroke='%23F4EFE5' stroke-opacity='.55'/%3E%3Cg fill='none' stroke='%23F4EFE5' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M16 8L24 12.5L16 17L8 12.5Z'/%3E%3Cpath d='M8 16.5L16 21L24 16.5M8 20.5L16 25L24 20.5'/%3E%3C/g%3E%3C/svg%3E"
+    />
+    <!-- Zero external CDN font requests — 100% offline & privacy-strict classical serif stack -->
+    <script>
+      (function () {
+        try {
+          var params = new URLSearchParams(window.location.search);
+          var paramTheme = params.get('theme');
+          var stored = localStorage.getItem('tokenglass-theme');
+          var theme =
+            paramTheme === 'dark' || paramTheme === 'light'
+              ? paramTheme
+              : stored === 'dark' || stored === 'light'
+                ? stored
+                : 'light';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          root.dataset.theme = theme;
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

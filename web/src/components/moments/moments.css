@@ -1,0 +1,682 @@
+/* Song Dynasty Moments Studio & standalone square-card export hooks
+ * 100% Classical Serif & Songti typography — ZERO sans-serif / Heiti anywhere! */
+
+.tg-moments,
+.tg-app .tg-square {
+  --song-serif: var(--tg-font-serif, "Songti SC", "STSong", "Noto Serif SC", "Baskerville", Georgia, serif);
+  --song-num: var(--tg-font-num, "Didot", "Bodoni 72", "Baskerville", "Palatino", "Georgia", "Songti SC", "STSong", serif);
+  font-family: var(--song-serif);
+}
+
+.tg-single-source {
+  font-size: 13.5px;
+  color: var(--secondary);
+  line-height: 1.8;
+  font-family: var(--tg-font-serif, "Songti SC", "STSong", "Noto Serif SC", "Baskerville", Georgia, serif);
+}
+
+/* Trend chart slot inside Summary.tsx — keeps grid shrinkable & positions export icon cleanly */
+.tg-trend-slot {
+  min-width: 0;
+  position: relative;
+}
+.tg-trend-slot:has(> .tg-square) .tg-chart-label {
+  padding-right: 34px;
+}
+.tg-trend-slot > .tg-square {
+  position: absolute;
+  top: -4px;
+  right: 0;
+  z-index: 2;
+}
+
+/* Standalone square-card export triggers — restrained hairline Song buttons */
+.tg-app .tg-square {
+  color: var(--muted);
+  border-radius: 2px;
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  vertical-align: middle;
+  flex: none;
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: var(--song-serif);
+  transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+}
+.tg-app .tg-square.has-label {
+  width: auto;
+  padding: 0 9px;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  color: var(--secondary);
+  border-color: var(--line);
+  background: transparent;
+}
+.tg-square svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 1.45;
+}
+.tg-app .tg-square:hover,
+.tg-app .tg-square:focus-visible {
+  background: var(--soft);
+  color: var(--accent-text);
+  border-color: color-mix(in srgb, var(--accent) 34%, transparent);
+}
+.tg-app .tg-square[data-state='saved'] {
+  color: var(--success);
+  border-color: color-mix(in srgb, var(--success) 38%, transparent);
+  background: color-mix(in srgb, var(--success) 10%, transparent);
+}
+.tg-app .tg-square[data-state='error'] {
+  color: var(--accent-text);
+  background: var(--soft);
+}
+.tg-app .tg-stat > div .tg-square svg {
+  color: var(--muted);
+  width: 13.5px;
+}
+.tg-app .tg-stat > div .tg-square:hover svg {
+  color: var(--accent-text);
+}
+.tg-stat > div .tg-square {
+  height: 20px;
+  width: 22px;
+}
+
+/* Sessions stat-group export button */
+.tg-stat-group {
+  position: relative;
+}
+.tg-stat-group .tg-square {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+}
+.tg-mini-label {
+  font-size: 12px;
+  color: var(--muted);
+  font-family: var(--song-serif, var(--tg-font-serif, "Songti SC", "STSong", Georgia, serif));
+}
+
+/* ==================== SONG DYNASTY MOMENTS STUDIO ==================== */
+.tg-moments {
+  color: var(--ink);
+  font-family: var(--song-serif);
+}
+.tg-moments button,
+.tg-moments input {
+  font-family: var(--song-serif);
+}
+.tg-moments-top {
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.tg-moments-top .tg-head-title {
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.tg-moments h1 {
+  font-family: var(--song-serif);
+  font-size: 26px;
+  letter-spacing: 0.04em;
+  font-weight: 500;
+  color: var(--ink);
+}
+.tg-moments-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.tg-moments .tg-field {
+  border-radius: 2px;
+  background: transparent;
+  border: 1px solid var(--line);
+  font-family: var(--song-serif);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  height: 34px;
+  padding: 0 12px;
+}
+.tg-moments .tg-field:hover {
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+  border-color: var(--rule);
+}
+.tg-moments .tg-toggle-pill[aria-pressed='true'] {
+  color: var(--accent-text);
+  background: var(--soft);
+  border-color: color-mix(in srgb, var(--accent) 42%, transparent);
+}
+.tg-moments .tg-toggle-pill[aria-pressed='true'] span {
+  color: var(--accent-text);
+}
+
+.tg-maker {
+  display: grid;
+  grid-template-columns: minmax(0, 1.58fr) minmax(308px, 1fr);
+  gap: 28px;
+  align-items: start;
+  margin-top: 22px;
+}
+
+/* Open Song scroll panels — abolish heavy rounded SaaS cards */
+.tg-maker .tg-panel {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.tg-maker .tg-panel:hover {
+  border-color: transparent;
+}
+.tg-maker .tg-panel > .tg-block-head h2 {
+  font-family: var(--song-serif);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+.tg-maker .tg-panel > .tg-block-head h2:before {
+  display: none;
+}
+.tg-maker .tg-choices {
+  padding-left: 26px;
+  border-left: 1px solid var(--line);
+}
+
+/* Segments (4 / 6 / 9 宫格) in Song hairline style */
+.tg-moments .tg-segments {
+  padding: 2px;
+  border-radius: 2px;
+  background: transparent;
+  border: 1px solid var(--line);
+}
+.tg-moments .tg-segments button {
+  border-radius: 1px;
+  font-family: var(--song-serif);
+  font-weight: 400;
+  font-size: 12.5px;
+  padding: 4px 12px;
+}
+.tg-moments .tg-segments button[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--ink) 7%, transparent);
+  border-color: var(--rule);
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* Ru-ware Pale Sky-Celadon & Pine-Soot Exhibition Preview Mat */
+.tg-squares-stage {
+  margin: 16px 0 18px;
+  padding: 18px;
+  border-radius: 2px;
+  border: 1px solid #262c29;
+  background: #0e1110;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+.tg-squares-stage[data-card-theme='light'] {
+  background: #d4dfd9;
+  border-color: #bcc9c2;
+}
+.tg-squares {
+  display: grid;
+  gap: 14px;
+}
+.tg-tile {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1px;
+  overflow: hidden;
+  cursor: grab;
+  background: #161817;
+  border: 1px solid #2f3431;
+  box-shadow: 0 6px 18px -12px rgba(0, 0, 0, 0.55);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+.tg-squares-stage[data-card-theme='light'] .tg-tile {
+  background: #f4efe5;
+  border-color: #c5bdb0;
+  box-shadow: 0 8px 20px -14px rgba(42, 54, 48, 0.26);
+}
+.tg-tile:active {
+  cursor: grabbing;
+}
+.tg-tile.is-selected {
+  border-color: #b63b2e;
+  box-shadow: 0 0 0 1.5px #b63b2e;
+}
+.tg-tile.is-drop-target {
+  transform: scale(0.97);
+  border-color: #b63b2e;
+  box-shadow: 0 0 0 2px #b63b2e;
+}
+
+/* Unobstructed top tile control strip */
+.tg-tile-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  height: 28px;
+  padding: 0 6px 0 7px;
+  background: #1c1f1d;
+  border-bottom: 1px solid #2e3330;
+}
+.tg-squares-stage[data-card-theme='light'] .tg-tile-bar {
+  background: #ece6da;
+  border-bottom-color: #d6cec0;
+}
+.tg-tile-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+}
+.tg-tile-index {
+  font-family: var(--song-num);
+  font-size: 11px;
+  font-weight: 400;
+  line-height: 1;
+  padding: 3px 5px;
+  border-radius: 1px;
+  color: #a6a49c;
+  background: rgba(239, 234, 224, 0.08);
+  flex: none;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+.tg-squares-stage[data-card-theme='light'] .tg-tile-index {
+  color: #59544b;
+  background: rgba(28, 27, 25, 0.07);
+}
+.tg-tile.is-selected .tg-tile-index {
+  background: #b63b2e;
+  color: #f4efe5;
+}
+.tg-tile-name {
+  font-family: var(--song-serif);
+  font-size: 12px;
+  font-weight: 400;
+  color: #d1cbc0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tg-squares-stage[data-card-theme='light'] .tg-tile-name {
+  color: #46423b;
+}
+.tg-tile.is-selected .tg-tile-name {
+  color: #efeae0;
+}
+.tg-squares-stage[data-card-theme='light'] .tg-tile.is-selected .tg-tile-name {
+  color: #1c1b19;
+}
+.tg-tile-save {
+  width: 21px;
+  height: 21px;
+  border-radius: 2px;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #9e9c94;
+  background: transparent;
+  border: 1px solid transparent;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+.tg-squares-stage[data-card-theme='light'] .tg-tile-save {
+  color: #6b655c;
+}
+.tg-tile-save:hover,
+.tg-tile-save:focus-visible {
+  background: #b63b2e;
+  color: #f4efe5;
+}
+.tg-tile-select {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  position: relative;
+}
+.tg-tile-select canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
+
+.tg-proof-bar {
+  padding-top: 6px;
+  border-top: 1px solid var(--line);
+}
+.tg-selected-caption {
+  font-family: var(--song-serif);
+  font-size: 14px;
+  color: var(--ink);
+  font-weight: 400;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.tg-selected-caption b {
+  font-family: var(--song-num);
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+.tg-position,
+.tg-pack-actions,
+.tg-inline {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.tg-position .tg-icon {
+  border-radius: 2px;
+  border: 1px solid var(--line);
+  width: 32px;
+  height: 32px;
+}
+.tg-position .tg-field {
+  margin-left: 6px;
+}
+
+/* Right section picker sidebar — open Song catalog */
+.tg-app .tg-choices p {
+  font-family: var(--song-serif);
+  font-size: 12.5px;
+  color: var(--secondary);
+  line-height: 1.85;
+  margin-top: 8px;
+}
+.tg-presets {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 16px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+}
+.tg-preset-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--secondary);
+  white-space: nowrap;
+}
+.tg-preset-pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.tg-preset-pills button {
+  font-family: var(--song-serif);
+  font-size: 12px;
+  font-weight: 400;
+  padding: 4px 9px;
+  border-radius: 2px;
+  color: var(--secondary);
+  background: transparent;
+  border: 1px solid transparent;
+}
+.tg-preset-pills button:hover {
+  color: var(--ink);
+  border-color: var(--line);
+}
+.tg-preset-pills button[aria-pressed='true'] {
+  color: var(--accent-text);
+  background: var(--soft);
+  border-color: color-mix(in srgb, var(--accent) 42%, transparent);
+}
+
+/* Editable colophon footer link input */
+.tg-footer-link-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 14px;
+}
+.tg-link-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 400;
+  color: var(--secondary);
+}
+.tg-link-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.tg-link-input-wrap input {
+  width: 100%;
+  height: 34px;
+  padding: 0 30px 0 10px;
+  border-radius: 2px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--song-num);
+  font-size: 13px;
+  font-weight: 400;
+  outline: none;
+  transition: border-color 0.16s ease;
+}
+.tg-link-input-wrap input:focus {
+  border-color: var(--accent);
+}
+.tg-link-input-wrap input::placeholder {
+  font-family: var(--song-serif);
+  color: var(--muted);
+}
+.tg-link-clear {
+  position: absolute;
+  right: 5px;
+  width: 22px;
+  height: 22px;
+  border-radius: 2px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+.tg-link-clear:hover {
+  background: var(--soft);
+  color: var(--ink);
+}
+
+.tg-app .tg-choices h3 {
+  font-family: var(--song-serif);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: var(--ink);
+  margin: 18px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+.tg-picks {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: 1fr 1fr;
+}
+.tg-picks button {
+  font-family: var(--song-serif);
+  font-size: 12.5px;
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  color: var(--secondary);
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  height: 34px;
+  white-space: nowrap;
+  min-width: 0;
+}
+.tg-picks button span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tg-picks b {
+  font-family: var(--song-num);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1;
+  color: #f4efe5;
+  background: #b63b2e;
+  min-width: 18px;
+  height: 18px;
+  border-radius: 1px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+}
+.tg-picks button[data-active='true'] {
+  color: var(--ink);
+  border-color: var(--rule);
+}
+.tg-picks button:hover:not(:disabled) {
+  color: var(--ink);
+  border-color: var(--rule);
+  background: color-mix(in srgb, var(--ink) 4%, transparent);
+}
+.tg-picks button[aria-pressed='true'] {
+  color: var(--ink);
+  border-color: var(--accent);
+  background: var(--soft);
+}
+
+.tg-pack-actions {
+  flex-direction: column;
+  gap: 9px;
+  margin-top: 20px;
+}
+.tg-pack-actions button {
+  width: 100%;
+  justify-content: center;
+  height: 40px;
+  border-radius: 2px;
+  font-family: var(--song-serif);
+  letter-spacing: 0.04em;
+}
+.tg-pack-actions .tg-field span,
+.tg-position .tg-field span {
+  max-width: none;
+  overflow: visible;
+}
+.tg-export-note {
+  font-family: var(--song-serif);
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 1.75;
+}
+
+@media (max-width: 1000px) {
+  .tg-maker {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .tg-maker .tg-choices {
+    padding-left: 0;
+    border-left: 0;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+  }
+  .tg-picks {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .tg-squares-stage {
+    padding: 8px;
+    margin: 12px 0;
+  }
+  .tg-squares {
+    gap: 7px;
+  }
+  .tg-proof .tg-segments button {
+    padding-inline: 8px;
+  }
+  .tg-moments h1 {
+    font-size: 20px;
+  }
+  .tg-moments .tg-head-title > span,
+  .tg-mini-label {
+    display: none;
+  }
+  .tg-moments-controls .tg-field {
+    height: 32px;
+    padding: 0 9px;
+    font-size: 12px;
+    gap: 5px;
+  }
+  .tg-picks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .tg-proof .tg-block-head > span {
+    font-size: 12px;
+  }
+  .tg-maker {
+    margin-top: 16px;
+    gap: 16px;
+  }
+  .tg-position {
+    gap: 4px;
+  }
+  .tg-stat > div .tg-square {
+    margin-left: auto;
+  }
+  .tg-stat:nth-child(odd) .tg-square {
+    margin-right: 10px;
+  }
+  .tg-trend-slot > .tg-square {
+    top: 10px;
+  }
+  .tg-tile-bar {
+    height: 24px;
+    padding: 0 4px 0 5px;
+  }
+  .tg-tile-name {
+    display: none;
+  }
+  .tg-tile-save {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .tg-moments .tg-block-head h2 {
+    font-size: 15px;
+  }
+}

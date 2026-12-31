@@ -370,7 +370,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     },
     footer: {
       privacyStatement: '100% Local-First · Reads usage metadata only · Never touches prompts or source code',
-      copyCmd: 'npx tokenglass',
+      copyCmd: 'npx -y github:lida408/tokenglass',
       copied: 'Copied!',
       generatedAt: 'Generated',
       dedupedNote: '{deduped} deduped events',
@@ -557,7 +557,7 @@ export const TRANSLATIONS: Record<Lang, Translations> = {
     },
     footer: {
       privacyStatement: '100% 纯本地运行 · 仅解析用量元数据 · 绝不读取提示词与业务源码',
-      copyCmd: 'npx tokenglass',
+      copyCmd: 'npx -y github:lida408/tokenglass',
       copied: '已复制!',
       generatedAt: '生成时间',
       dedupedNote: '去重后共 {deduped} 条事件',

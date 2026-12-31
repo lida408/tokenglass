@@ -125,7 +125,7 @@ export function buildGithubMarkdownSnippet(handle?: string): string {
   const cleanHandle = normalizeHandle(handle);
   const alt = cleanHandle ? `TokenGlass AI Usage — ${cleanHandle}` : 'TokenGlass AI Token Usage';
   return [
-    `<!-- Generated locally with \`npx tokenglass export --format svg -o tokenglass.svg\` -->`,
+    `<!-- Generated locally with \`npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg\` -->`,
     `<p align="center">`,
     `  <a href="https://github.com/lida408/tokenglass">`,
     `    <img src="./tokenglass.svg" alt="${alt}" width="840" />`,

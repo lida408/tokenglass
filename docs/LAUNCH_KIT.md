@@ -34,7 +34,7 @@ Upload a `1280x640` PNG rendered from [`docs/assets/social-preview.svg`](assets/
 Run one command to see every AI token you burned across your local coding tools — **100% on-device, zero API keys, zero data uploads**:
 
 ```bash
-npx tokenglass
+npx -y github:lida408/tokenglass
 ```
 
 ### Highlights
@@ -42,7 +42,7 @@ npx tokenglass
 - **Cache Savings Calculator:** See exactly how much prompt caching saved you in real USD and hit rate.
 - **Interactive Dashboard:** 365-day heatmap, 7x24 circadian coding rhythm, model/provider breakdown, token anatomy, top projects, Dark/Light themes, EN/中文 bilingual toggle, and Privacy Mode.
 - **Share Studio (4 Templates):** Thermal Receipt, Obsidian Wrapped, Swiss Editorial Poster, and GitHub Profile Card across `16:9`, `1:1`, `4:5`, and `9:16` with 2x PNG & SVG export.
-- **Terminal Receipt & GitHub SVG CLI:** `npx tokenglass receipt` and `npx tokenglass export --format svg -o tokenglass.svg`.
+- **Terminal Receipt & GitHub SVG CLI:** `npx -y github:lida408/tokenglass receipt` and `npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg`.
 ```
 
 ---
@@ -57,7 +57,7 @@ Turns out I burned 271M tokens across Claude Code, Codex, Cursor & Gemini CLI �
 
 One command. 100% local. Zero API keys.
 
-$ npx tokenglass
+$ npx -y github:lida408/tokenglass
 
 Meet TokenGlass (MIT) 🧵👇
 ```
@@ -92,12 +92,12 @@ Includes 1-click Privacy Mode to mask private repo names + optional hide-spend t
 Don't even want to open a browser?
 
 Run:
-$ npx tokenglass receipt
+$ npx -y github:lida408/tokenglass receipt
 
 Prints a crisp ANSI receipt + 52-week Unicode heatmap right inside your terminal.
 
 Or generate a self-contained SVG card for your GitHub Profile README:
-$ npx tokenglass export --format svg -o tokenglass.svg
+$ npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg
 ```
 
 **Post 5 (Privacy & Engineering Trust — `architecture.svg`)**
@@ -107,7 +107,7 @@ Privacy was non-negotiable:
 • Reads ONLY timestamp, model, and token usage counters
 • NEVER reads prompts, assistant replies, or source code
 • ZERO network requests & ZERO telemetry
-• Zero native C++ addons — `npx tokenglass` works instantly on Node 18+
+• Zero native C++ addons — `npx -y github:lida408/tokenglass` works instantly on Node 18+
 
 Inspect every scanner in `src/core/scanners/`.
 ```
@@ -115,7 +115,7 @@ Inspect every scanner in `src/core/scanners/`.
 **Post 6 (CTA + Live Demo + Contributors)**
 ```text
 Try it right now on your own machine:
-$ npx tokenglass
+$ npx -y github:lida408/tokenglass
 
 Or explore the interactive demo in your browser (zero install):
 https://lida408.github.io/tokenglass/
@@ -138,7 +138,7 @@ Drop your Thermal Receipt below — curious who has the highest cache hit rate �
 
 不用配 API Key，不上传任何数据，不读任何代码和对话内容。
 
-$ npx tokenglass
+$ npx -y github:lida408/tokenglass
 
 看看今年 Prompt Cache 悄悄帮你省了多少美金 🧵👇
 ```
@@ -169,10 +169,10 @@ $ npx tokenglass
 **推文 4（命令行玩法 + GitHub 链接）**
 ```text
 不想开浏览器？直接在终端打一张小票出来：
-$ npx tokenglass receipt
+$ npx -y github:lida408/tokenglass receipt
 
 或者一键导出 GitHub 主页 SVG 卡片：
-$ npx tokenglass export --format svg -o tokenglass.svg
+$ npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg
 
 免安装在线体验 Demo：https://lida408.github.io/tokenglass/
 GitHub 开源仓库（MIT）：https://github.com/lida408/tokenglass
@@ -196,11 +196,11 @@ Hi HN,
 I built TokenGlass (MIT, Node 18+), a local-first CLI and web dashboard that scans local session logs from AI coding tools (Claude Code, Codex CLI, Gemini CLI, OpenCode, Cursor, Cline, Roo Code, Windsurf, Antigravity, Aider) and visualizes token consumption, estimated API cost, and prompt-caching savings.
 
 Quick try without touching your local files:
-  npx tokenglass --demo
-  npx tokenglass --demo receipt
+  npx -y github:lida408/tokenglass --demo
+  npx -y github:lida408/tokenglass --demo receipt
 
 Or scan your own machine:
-  npx tokenglass
+  npx -y github:lida408/tokenglass
 
 Why I built it:
 - Most AI coding usage is now split across 3–5 tools (CLI agents + IDE extensions), making it hard to see total burn or whether prompt caching is actually working.
@@ -236,10 +236,10 @@ Would love feedback on pricing edge cases, missing local log paths on Linux/Wind
 所以写了个开源小工具 **TokenGlass**（MIT 协议，Node 18+，无原生 C++ 依赖，避免 `node-gyp` 翻车）：
 
 **体验方式：**
-- `npx tokenglass` — 扫描本机日志并启动本地 Web 仪表盘（仅监听 127.0.0.1）
-- `npx tokenglass --demo` — 用内置 365 天仿真数据先看效果
-- `npx tokenglass receipt` — 直接在终端打印 ANSI 热敏小票 + 52 周 Unicode 热力图
-- `npx tokenglass export --format svg -o tokenglass.svg` — 导出可直接嵌进 GitHub Profile README 的自包含 SVG 卡片
+- `npx -y github:lida408/tokenglass` — 扫描本机日志并启动本地 Web 仪表盘（仅监听 127.0.0.1）
+- `npx -y github:lida408/tokenglass --demo` — 用内置 365 天仿真数据先看效果
+- `npx -y github:lida408/tokenglass receipt` — 直接在终端打印 ANSI 热敏小票 + 52 周 Unicode 热力图
+- `npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg` — 导出可直接嵌进 GitHub Profile README 的自包含 SVG 卡片
 
 **隐私说明：**
 - 100% 本地运行，零遥测、零上传、不需要任何 API Key
@@ -266,7 +266,7 @@ GitHub 仓库：https://github.com/lida408/tokenglass
 - 封面图：`4:5` 竖版 **Thermal Receipt（赛博热敏超市小票）** 或 **Obsidian Wrapped（暗黑年度海报）**
 - 图 2：暗黑模式总览大屏
 - 图 3：瑞士网格海报（`4:5` 竖版）
-- 图 4：终端 `npx tokenglass receipt` 截图
+- 图 4：终端 `npx -y github:lida408/tokenglass receipt` 截图
 
 **标题候选（选 1）：**
 - `测了一下今年给 AI 烧了多少 Token，小票打出来直接破防🧾`
@@ -285,7 +285,7 @@ GitHub 仓库：https://github.com/lida408/tokenglass
 
 重点是：
 ✅ 100% 本地跑，不联网、不要 API Key、绝不读你的代码和聊天内容
-✅ 一行命令 `npx tokenglass` 直接出图
+✅ 一行命令 `npx -y github:lida408/tokenglass` 直接出图
 ✅ 自带 4 套神仙海报模板（超市热敏小票 / 暗黑杂志封面 / 瑞士网格海报 / GitHub 卡片），一键隐藏真实项目名晒图不社死！
 ✅ 同时统计 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Cline
 
@@ -302,13 +302,13 @@ GitHub 仓库：https://github.com/lida408/tokenglass
 ```text
 今年写了多少代码不知道，但给 AI 喂了 2.7 亿 Token 是实打实的🧾
 好消息是 Prompt 缓存帮我省了 $437，四舍五入等于白赚。
-用开源小工具 `npx tokenglass` 本地一键生成的，不联网不传数据，测完顺手出张小票。
+用开源小工具 `npx -y github:lida408/tokenglass` 本地一键生成的，不联网不传数据，测完顺手出张小票。
 ```
 
 **版本 B（极简极客风）**
 ```text
 2026 AI Coding Wrapped 🧾
-一行 `npx tokenglass`，本地扫描 Claude Code / Cursor / Codex 日志，100% 离线出年度账单。
+一行 `npx -y github:lida408/tokenglass`，本地扫描 Claude Code / Cursor / Codex 日志，100% 离线出年度账单。
 开源项目，推荐给重度 AI 编程选手。
 ```
 
@@ -322,7 +322,7 @@ GitHub 仓库：https://github.com/lida408/tokenglass
 
 ## 8. Post-Launch Viral Growth Flywheel
 
-1. **Built-in Organic Watermark:** Every exported Share Studio card and terminal receipt subtly displays `npx tokenglass`, turning every screenshot shared on X, WeChat, or Xiaohongshu into a zero-friction acquisition funnel.
+1. **Built-in Organic Watermark:** Every exported Share Studio card and terminal receipt subtly displays `npx -y github:lida408/tokenglass`, turning every screenshot shared on X, WeChat, or Xiaohongshu into a zero-friction acquisition funnel.
 2. **GitHub Profile README Loop:** Developers embedding `tokenglass.svg` in their GitHub profile README link back to the TokenGlass repository, driving continuous passive stars.
 3. **5-Minute Scanner PR Flywheel:** Every newly launched AI IDE or CLI triggers contributors to open a PR following `CONTRIBUTING.md` — each contributor organically shares support for their favorite tool with that tool's community.
 4. **Live Static Demo Fallback:** Deploying `dist/web` on GitHub Pages eliminates the #1 star-conversion drop-off ("looks cool, I'll try it later" -> instant gratification in 1 click).

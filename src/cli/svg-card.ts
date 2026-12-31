@@ -538,8 +538,8 @@ export function generateGithubSvgCard(
   <!-- Footer Strip -->
   <g>
     <text x="24" y="426" font-family="${FONT_SANS}" font-size="11" fill="${p.textMuted}">${escapeXml(footerLeft)}</text>
-    <rect x="698" y="411" width="118" height="21" rx="6" fill="${p.pillBg}" stroke="${p.pillBorder}" stroke-width="1" />
-    <text x="757" y="425" text-anchor="middle" font-family="${FONT_MONO}" font-size="11" font-weight="600" fill="${p.accentText}">npx tokenglass</text>
+    <rect x="592" y="411" width="224" height="21" rx="6" fill="${p.pillBg}" stroke="${p.pillBorder}" stroke-width="1" />
+    <text x="704" y="425" text-anchor="middle" font-family="${FONT_MONO}" font-size="10.5" font-weight="600" fill="${p.accentText}">npx -y github:lida408/tokenglass</text>
   </g>
 </svg>
 `;

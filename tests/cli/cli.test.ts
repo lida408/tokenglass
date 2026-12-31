@@ -105,10 +105,10 @@ describe('CLI formatters & privacy sanitization', () => {
     const enNoCost = generateSocialCaption(report, { lang: 'en', hideCost: true });
     const zhFull = generateSocialCaption(report, { lang: 'zh', hideCost: false });
 
-    expect(enFull).toContain('npx tokenglass');
+    expect(enFull).toContain('npx -y github:lida408/tokenglass');
     expect(enFull).toContain('$');
     expect(enNoCost).not.toContain('$');
-    expect(zhFull).toContain('npx tokenglass');
+    expect(zhFull).toContain('npx -y github:lida408/tokenglass');
     expect(zhFull).toContain('TokenGlass');
   });
 });
@@ -126,7 +126,7 @@ describe('GitHub README SVG Card Generator', () => {
     expect(svg).toContain('<svg xmlns="http://www.w3.org/2000/svg" width="840" height="440"');
     expect(svg.trim().endsWith('</svg>')).toBe(true);
     expect(svg).toContain('@octocat');
-    expect(svg).toContain('npx tokenglass');
+    expect(svg).toContain('npx -y github:lida408/tokenglass');
     expect(svg).toContain('CACHE SAVED');
     expect(svg).toContain('CULTIVATION RANK');
     expect(svg).toContain('Midnight Alchemist');
@@ -196,7 +196,7 @@ describe('Terminal ANSI Receipt & Unicode Heatmap Renderer', () => {
         const plain = stripAnsi(output);
         expect(plain).toContain('TOKENGLASS');
         expect(plain).toContain('@dev');
-        expect(plain).toContain('npx tokenglass');
+        expect(plain).toContain('npx -y github:lida408/tokenglass');
         // Privacy mode masks demo project names
         expect(plain).toContain('project-alpha');
         expect(plain).not.toContain('nebula-runtime');
@@ -399,7 +399,7 @@ describe('CLI command & argument routing', () => {
     const mdOut = h3.getStdout();
     expect(mdOut).toContain('# TokenGlass AI Token Report');
     expect(mdOut).toContain('## Model Breakdown');
-    expect(mdOut).toContain('npx tokenglass');
+    expect(mdOut).toContain('npx -y github:lida408/tokenglass');
   });
 
   it('supports `tokenglass --dry-run` pre-flight transparent inspection covering all 14 scanners without scanning or starting server', async () => {

@@ -51,12 +51,14 @@
 需要 **Node.js 18+**（Node 22.5+ 原生内置 `node:sqlite`，可直接只读解析 SQLite 存储而无需额外工具）。
 
 ```bash
-npx tokenglass               # 扫描本机 AI 日志并打开宋风仪表盘
-npx tokenglass --demo        # 使用内置 365 天确定性演示数据体验
-npx tokenglass --dry-run     # 扫描前预检所有只读路径（不读文件内容）
-npx tokenglass receipt       # 在终端打印 ANSI 热敏小票与 52 周热力图
-npx tokenglass export --format svg --lang zh -o tokenglass.svg  # 导出 GitHub 主页 SVG 卡片
+npx -y github:lida408/tokenglass               # 扫描本机 AI 日志并打开宋风仪表盘
+npx -y github:lida408/tokenglass --demo        # 使用内置 365 天确定性演示数据体验
+npx -y github:lida408/tokenglass --dry-run     # 扫描前预检所有只读路径（不读文件内容）
+npx -y github:lida408/tokenglass receipt       # 在终端打印 ANSI 热敏小票与 52 周热力图
+npx -y github:lida408/tokenglass export --format svg --lang zh -o tokenglass.svg  # 导出 GitHub 主页 SVG 卡片
 ```
+
+> **提示：** npm 上的 `tokenglass` 同名包为无关第三方项目，请务必使用 `npx -y github:lida408/tokenglass`（或 `git clone` 本仓库）运行。
 
 > **免安装静态演示（GitHub Pages）：** 仓库已内置 [`.github/workflows/deploy-demo.yml`](.github/workflows/deploy-demo.yml)（`VITE_STATIC_DEMO=true npm run build:web`），自动将纯前端演示版发布至 `https://lida408.github.io/tokenglass/`。
 
@@ -112,8 +114,8 @@ npx tokenglass export --format svg --lang zh -o tokenglass.svg  # 导出 GitHub 
 
 ```bash
 # 1. 导出隐私脱敏后的本机 JSON 快照
-npx tokenglass export --format json --range all --privacy -o all.json
-npx tokenglass export --format json --range year --privacy -o year.json
+npx -y github:lida408/tokenglass export --format json --range all --privacy -o all.json
+npx -y github:lida408/tokenglass export --format json --range year --privacy -o year.json
 
 # 2. 打包为单文件离线 HTML（完整包含总览长卷与朋友圈工坊）
 npm run build
@@ -127,8 +129,8 @@ npm run snapshot -- -o tokenglass-report.html all.json year.json
 无需开浏览器，命令行直接打印 76 列等宽对齐的 ANSI 热敏小票与 52 周 Unicode 热力图（`·░▒▓█`），或生成零外部字体依赖的自包含 SVG 卡片嵌进 GitHub Profile README：
 
 ```bash
-npx tokenglass receipt --privacy --lang zh
-npx tokenglass export --format svg --lang zh --handle "@yourhandle" --privacy -o tokenglass.svg
+npx -y github:lida408/tokenglass receipt --privacy --lang zh
+npx -y github:lida408/tokenglass export --format svg --lang zh --handle "@yourhandle" --privacy -o tokenglass.svg
 ```
 
 ```markdown
@@ -181,9 +183,9 @@ npx tokenglass export --format svg --lang zh --handle "@yourhandle" --privacy -o
 
 | 命令 | 说明 |
 | :--- | :--- |
-| `npx tokenglass` | 扫描本机 AI 日志，打印精简摘要并启动本地宋风仪表盘（`127.0.0.1:4173`） |
-| `npx tokenglass receipt` | 在终端输出截图级 ANSI 热敏小票与 52 周 Unicode 热力图 |
-| `npx tokenglass export` | 导出自包含 GitHub README 卡片（`svg`）、脱敏快照（`json`）或汇总表（`md`） |
+| `npx -y github:lida408/tokenglass` | 扫描本机 AI 日志，打印精简摘要并启动本地宋风仪表盘（`127.0.0.1:4173`） |
+| `npx -y github:lida408/tokenglass receipt` | 在终端输出截图级 ANSI 热敏小票与 52 周 Unicode 热力图 |
+| `npx -y github:lida408/tokenglass export` | 导出自包含 GitHub README 卡片（`svg`）、脱敏快照（`json`）或汇总表（`md`） |
 
 ### 常用选项
 

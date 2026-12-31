@@ -51,12 +51,14 @@
 Requires **Node.js 18+** (Node 22.5+ enables built-in `node:sqlite` for SQLite-backed IDE stores without external binaries).
 
 ```bash
-npx tokenglass               # Scan local AI logs & open Song Dynasty dashboard
-npx tokenglass --demo        # Preview with deterministic 365-day sample data
-npx tokenglass --dry-run     # Inspect exact read-only paths before reading any file
-npx tokenglass receipt       # Print ANSI thermal receipt & 52-week Unicode heatmap
-npx tokenglass export --format svg -o tokenglass.svg  # Standalone GitHub README card
+npx -y github:lida408/tokenglass               # Scan local AI logs & open Song Dynasty dashboard
+npx -y github:lida408/tokenglass --demo        # Preview with deterministic 365-day sample data
+npx -y github:lida408/tokenglass --dry-run     # Inspect exact read-only paths before reading any file
+npx -y github:lida408/tokenglass receipt       # Print ANSI thermal receipt & 52-week Unicode heatmap
+npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg  # Standalone GitHub README card
 ```
+
+> **Note:** The `tokenglass` name on npm belongs to an unrelated package — always run via `npx -y github:lida408/tokenglass` (or `git clone` below).
 
 > **Static Web Demo (GitHub Pages):** This repository ships [`.github/workflows/deploy-demo.yml`](.github/workflows/deploy-demo.yml) (`VITE_STATIC_DEMO=true npm run build:web`) to publish a zero-backend interactive demo at `https://lida408.github.io/tokenglass/`.
 
@@ -112,8 +114,8 @@ Create a completely self-contained, privacy-masked HTML report that works offlin
 
 ```bash
 # 1. Export one or more local snapshots as privacy-masked JSON
-npx tokenglass export --format json --range all --privacy -o all.json
-npx tokenglass export --format json --range year --privacy -o year.json
+npx -y github:lida408/tokenglass export --format json --range all --privacy -o all.json
+npx -y github:lida408/tokenglass export --format json --range year --privacy -o year.json
 
 # 2. Bundle into a single offline HTML file (includes Overview + Moments Studio)
 npm run build
@@ -127,8 +129,8 @@ npm run snapshot -- -o tokenglass-report.html all.json year.json
 Print a 76-column ANSI thermal receipt + 52-week Unicode heatmap (`·░▒▓█`) directly in your terminal, or export a self-contained zero-external-font SVG card for your GitHub Profile README:
 
 ```bash
-npx tokenglass receipt --privacy --lang en
-npx tokenglass export --format svg --handle "@yourhandle" --privacy -o tokenglass.svg
+npx -y github:lida408/tokenglass receipt --privacy --lang en
+npx -y github:lida408/tokenglass export --format svg --handle "@yourhandle" --privacy -o tokenglass.svg
 ```
 
 ```markdown
@@ -181,9 +183,9 @@ npx tokenglass export --format svg --handle "@yourhandle" --privacy -o tokenglas
 
 | Command | Description |
 | :--- | :--- |
-| `npx tokenglass` | Scan local AI logs, print compact summary, and launch local dashboard (`127.0.0.1:4173`) |
-| `npx tokenglass receipt` | Print screenshot-ready ANSI terminal receipt & 52-week Unicode heatmap |
-| `npx tokenglass export` | Export standalone GitHub README card (`svg`), sanitized snapshot (`json`), or table (`md`) |
+| `npx -y github:lida408/tokenglass` | Scan local AI logs, print compact summary, and launch local dashboard (`127.0.0.1:4173`) |
+| `npx -y github:lida408/tokenglass receipt` | Print screenshot-ready ANSI terminal receipt & 52-week Unicode heatmap |
+| `npx -y github:lida408/tokenglass export` | Export standalone GitHub README card (`svg`), sanitized snapshot (`json`), or table (`md`) |
 
 ### Options
 

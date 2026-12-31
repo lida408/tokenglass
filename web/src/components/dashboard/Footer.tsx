@@ -14,7 +14,7 @@ export function Footer({ report, t }: FooterProps) {
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText('npx tokenglass');
+      await navigator.clipboard.writeText('npx -y github:lida408/tokenglass');
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1800);
     } catch {

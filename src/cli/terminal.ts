@@ -496,11 +496,11 @@ export function renderTerminalReceipt(
   out.push(box.dotted());
 
   // Barcode + Footer
-  const barcode = s.dim('┃┃▌┃▌┃┃▌▌┃┃▌┃▌┃┃▌┃▌┃┃▌');
+  const barcode = s.dim('┃┃▌┃▌┃┃▌▌┃┃▌┃▌');
   out.push(
     box.splitLine(
       barcode,
-      `${s.dim(hasAccount ? 'local + codex account · ' : '100% local · zero API keys · ')}${s.emeraldBold('npx tokenglass')}`,
+      `${s.dim(hasAccount ? 'local + codex account · ' : '100% local · ')}${s.emeraldBold('npx -y github:lida408/tokenglass')}`,
     ),
   );
   out.push(box.bottom());

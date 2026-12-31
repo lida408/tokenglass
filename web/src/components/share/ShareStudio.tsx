@@ -264,7 +264,7 @@ export function ShareStudio({
   const readmeMarkdown = useMemo(() => buildGithubMarkdownSnippet(handle), [handle]);
 
   const cliCommand = useMemo(() => {
-    const parts = ['npx tokenglass export --format svg -o tokenglass.svg'];
+    const parts = ['npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg'];
     if (cardTheme === 'light') parts.push('--theme light');
     if (lang === 'zh') parts.push('--lang zh');
     if (privacyMode) parts.push('--privacy');

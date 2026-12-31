@@ -12,7 +12,7 @@ A concise description of the bug and what you expected to happen instead.
 
 ## Reproduction Steps
 
-1. Command run (e.g. `npx tokenglass`, `npx tokenglass --demo`, `npx tokenglass receipt`):
+1. Command run (e.g. `npx -y github:lida408/tokenglass`, `npx -y github:lida408/tokenglass --demo`, `npx -y github:lida408/tokenglass receipt`):
 2. Actions taken in CLI or Web UI:
 3. Error message or unexpected output:
 

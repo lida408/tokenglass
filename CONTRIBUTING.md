@@ -11,7 +11,7 @@ Whether you are adding a scanner for a new AI IDE/CLI, updating model pricing ra
 Before opening a PR, please keep TokenGlass's three core promises in mind:
 
 1. **Privacy by Construction:** Scanners may **only** extract numeric token counts, model names, timestamps, session/request IDs, and sanitized project basenames. **Never** read, retain, log, or transmit prompt text, assistant responses, source code, or raw home-directory usernames.
-2. **Zero Native C++ Addons:** `npx tokenglass` must install and run cleanly on Node.js 18+ without `node-gyp` compilation. Prefer standard Node APIs (`node:fs`, `node:readline`, `node:sqlite` with safe CLI fallback).
+2. **Zero Native C++ Addons:** `npx -y github:lida408/tokenglass` must install and run cleanly on Node.js 18+ without `node-gyp` compilation. Prefer standard Node APIs (`node:fs`, `node:readline`, `node:sqlite` with safe CLI fallback).
 3. **Fail-Safe Scanning:** Missing directories, corrupted JSONL lines, locked SQLite files, or permission errors must never crash a scan. Always skip gracefully and return partial results.
 
 ---

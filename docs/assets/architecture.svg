@@ -124,7 +124,7 @@
     <g transform="translate(0, 184)">
       <rect x="0" y="0" width="280" height="64" rx="10" fill="#16181F" stroke="#FFFFFF" stroke-opacity="0.14"/>
       <text x="16" y="25" font-family="-apple-system, BlinkMacSystemFont, 'Inter', sans-serif" font-size="13.5" font-weight="700" fill="#FAFAFA">Terminal ANSI Receipt</text>
-      <text x="16" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#34D399">npx tokenglass receipt</text>
+      <text x="16" y="45" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="9.5" fill="#34D399">npx -y github:lida408/tokenglass receipt</text>
     </g>
 
     <g transform="translate(0, 262)">

@@ -2083,8 +2083,8 @@ export function renderFluidPaperTextures(input: PaperTextureInput): FluidPaperTe
   fctx.fillStyle = isDay ? 'rgba(111, 106, 96, 0.82)' : 'rgba(158, 152, 139, 0.84)';
   const cleanSupplement = supplementNote ? sanitizeNoteForHideCost(supplementNote, hideCost) : '';
   const bottomLine = cleanSupplement
-    ? `${compactRange}  ·  ${cleanSupplement}  ·  npx tokenglass`
-    : `${compactRange}  ·  ${sourceBadge}  ·  npx tokenglass`;
+    ? `${compactRange}  ·  ${cleanSupplement}  ·  github.com/lida408/tokenglass`
+    : `${compactRange}  ·  ${sourceBadge}  ·  github.com/lida408/tokenglass`;
   drawFittedSingleLine(
     fctx,
     bottomLine,
@@ -2616,8 +2616,8 @@ export function renderFluidPaperTextures(input: PaperTextureInput): FluidPaperTe
   // Concise caption centered cleanly directly underneath the bars (NEVER touches the seal!)
   bctx.textBaseline = 'middle';
   bctx.fillStyle = inkMuted;
-  bctx.font = `500 22px ${MONO_FONT}`;
-  drawTrackedText(bctx, 'npx tokenglass', barcodeCenterX, 1128, 1.4, 'center');
+  bctx.font = `500 18px ${MONO_FONT}`;
+  drawTrackedText(bctx, 'github.com/lida408/tokenglass', barcodeCenterX, 1128, 0.8, 'center');
   bctx.restore();
 
   // Authentic Hand-Carved Verification Cinnabar Seal ("验讫" / "真印")

@@ -515,7 +515,7 @@
   <!-- Footer Strip -->
   <g>
     <text x="24" y="426" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Helvetica, Arial, sans-serif" font-size="11" fill="#7D8590">100% local · zero API keys · demo data</text>
-    <rect x="698" y="411" width="118" height="21" rx="6" fill="#21262D" stroke="#30363D" stroke-width="1" />
-    <text x="757" y="425" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#3FB950">npx tokenglass</text>
+    <rect x="592" y="411" width="224" height="21" rx="6" fill="#21262D" stroke="#30363D" stroke-width="1" />
+    <text x="704" y="425" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#3FB950">npx -y github:lida408/tokenglass</text>
   </g>
 </svg>

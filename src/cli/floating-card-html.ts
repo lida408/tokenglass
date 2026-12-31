@@ -595,7 +595,7 @@ export function generateFloatingHtmlCard(
               </div>
               <div class="foot">
                 <span>${frontFooterLeft}</span>
-                <span style="font-family:var(--mono);color:var(--gold)">npx tokenglass</span>
+                <span style="font-family:var(--mono);color:var(--gold)">github.com/lida408/tokenglass</span>
               </div>
             </div>
           </div>

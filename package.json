@@ -51,6 +51,7 @@
     "LICENSE"
   ],
   "scripts": {
+    "prepare": "npm run build",
     "start": "node bin/local-start.mjs",
     "snapshot": "node scripts/snapshot.mjs",
     "dev:web": "vite",

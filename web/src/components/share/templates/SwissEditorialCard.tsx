@@ -313,7 +313,7 @@ export function SwissEditorialCard({
           letterSpacing: '0.04em',
         }}
       >
-        npx tokenglass
+        npx -y github:lida408/tokenglass
       </span>
     </div>
   );

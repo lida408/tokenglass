@@ -103,7 +103,7 @@ export function GithubProfileCard({
             </span>
             <span>— tokenglass.svg</span>
           </div>
-          <span style={{ color: accentCol }}>npx tokenglass export --format svg</span>
+          <span style={{ color: accentCol }}>npx -y github:lida408/tokenglass export --format svg</span>
         </div>
 
         <div
@@ -361,7 +361,7 @@ export function GithubProfileCard({
             }}
           >
             <div style={{ color: mutedCol }}>
-              $ <span style={{ color: accentCol, fontWeight: 700 }}>npx tokenglass export --format svg -o tokenglass.svg</span>
+              $ <span style={{ color: accentCol, fontWeight: 700 }}>npx -y github:lida408/tokenglass export --format svg -o tokenglass.svg</span>
             </div>
             <div style={{ color: textCol, marginTop: '2px' }}>
               ![TokenGlass](./tokenglass.svg)

@@ -349,8 +349,8 @@ export function generateMarkdownSummary(
     lines.push('---');
     lines.push(
       hasAccount
-        ? '*由 [`npx tokenglass`](https://github.com/lida408/tokenglass) 生成 · 本机日志不上传，Codex 总量经本机 Codex CLI 同步官方汇总。*'
-        : '*由 [`npx tokenglass`](https://github.com/lida408/tokenglass) 100% 本地生成 · 零 API Key · 不上传任何代码或对话。*',
+        ? '*由 [`npx -y github:lida408/tokenglass`](https://github.com/lida408/tokenglass) 生成 · 本机日志不上传，Codex 总量经本机 Codex CLI 同步官方汇总。*'
+        : '*由 [`npx -y github:lida408/tokenglass`](https://github.com/lida408/tokenglass) 100% 本地生成 · 零 API Key · 不上传任何代码或对话。*',
     );
   } else {
     lines.push(`# TokenGlass AI Token Report${handle ? ` — ${handle}` : ''}`);
@@ -433,8 +433,8 @@ export function generateMarkdownSummary(
     lines.push('---');
     lines.push(
       hasAccount
-        ? '*Generated via [`npx tokenglass`](https://github.com/lida408/tokenglass) · Local logs never leave your machine; Codex totals synced via local Codex CLI.*'
-        : '*Generated 100% locally via [`npx tokenglass`](https://github.com/lida408/tokenglass) · Zero API keys · Never uploads prompts or code.*',
+        ? '*Generated via [`npx -y github:lida408/tokenglass`](https://github.com/lida408/tokenglass) · Local logs never leave your machine; Codex totals synced via local Codex CLI.*'
+        : '*Generated 100% locally via [`npx -y github:lida408/tokenglass`](https://github.com/lida408/tokenglass) · Zero API keys · Never uploads prompts or code.*',
     );
   }
 
@@ -475,7 +475,7 @@ export function generateSocialCaption(
       `人格认证：「${archetype.titleZh}」— 约等于通读 ${novels} ${insights.funEquivalents.novelReferenceZh}，最长连续炼丹 ${summary.longestStreak} 天 🔥`,
       ``,
       `100% 本地扫描、不用填 API Key，终端一行直接出小票和海报：`,
-      `npx tokenglass`,
+      `npx -y github:lida408/tokenglass`,
       `#TokenGlass #赛博修仙 #AICoding #开发者年度账单`,
     ].join('\n');
   }
@@ -492,6 +492,6 @@ export function generateSocialCaption(
     `• Archetype: ${archetype.titleEn} · ${summary.longestStreak}-day streak (≈ ${novels} ${insights.funEquivalents.novelReferenceEn})`,
     ``,
     `100% local, zero API keys, instant receipt & Wrapped cards:`,
-    `npx tokenglass`,
+    `npx -y github:lida408/tokenglass`,
   ].join('\n');
 }

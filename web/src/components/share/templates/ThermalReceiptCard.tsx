@@ -498,7 +498,7 @@ export function ThermalReceiptCard({
                   <span>{meta.account
                     ? (lang === 'zh' ? '官方总量 · 本机明细估值' : 'OFFICIAL TOTAL · LOCAL EST.')
                     : (lang === 'zh' ? '100% 本地生成 · 零上传' : '100% LOCAL · ZERO API KEYS')}</span>
-                  <span style={{ fontWeight: 800, color: '#1C1917' }}>npx tokenglass</span>
+                  <span style={{ fontWeight: 800, color: '#1C1917' }}>github.com/lida408/tokenglass</span>
                 </div>
               </div>
             </div>
@@ -789,7 +789,7 @@ export function ThermalReceiptCard({
 
           <div style={dashedRule} />
 
-          {/* Barcode + npx tokenglass Footer */}
+          {/* Barcode + Repo Footer */}
           <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '5px' }}>
             <ThermalBarcode seed={`${receiptNo}-${summary.totalTokens}-${ratio}`} height={isSquare ? 34 : 42} />
             <div
@@ -810,7 +810,7 @@ export function ThermalReceiptCard({
               }}
             >
               {lang === 'zh' ? '感谢写码 · ' : 'THANK YOU FOR SHIPPING · '}
-              <span style={{ color: '#047857' }}>npx tokenglass</span>
+              <span style={{ color: '#047857' }}>github.com/lida408/tokenglass</span>
             </div>
           </div>
         </div>

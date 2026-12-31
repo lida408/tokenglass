@@ -467,7 +467,7 @@ export function ObsidianWrappedCard({
           padding: '4px 10px',
         }}
       >
-        npx tokenglass
+        npx -y github:lida408/tokenglass
       </div>
     </div>
   );
